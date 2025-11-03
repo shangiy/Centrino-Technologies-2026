@@ -27,8 +27,10 @@ export function HeroSection() {
                 Our Services <ArrowRight className="ml-2" />
               </Link>
             </Button>
-            <Button size="lg" variant="outline">
-              <Link href="#contact">Contact Us</Link>
+            <Button size="lg" variant="outline" asChild>
+              <Link href="#contact">
+                Explore more <ArrowRight className="ml-2" />
+              </Link>
             </Button>
           </div>
         </div>
