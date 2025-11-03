@@ -29,6 +29,13 @@ export function HeroSection() {
         </div>
         <div className="relative h-[400px] w-full md:h-full">
           <SplineRobot />
+          <div className="absolute bottom-4 right-4">
+            <Button size="lg" asChild>
+              <Link href="#services">
+                Our services <ArrowRight className="ml-2" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
     </section>
