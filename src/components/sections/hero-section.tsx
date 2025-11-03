@@ -22,11 +22,6 @@ export function HeroSection() {
             boundaries of digital innovation.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
-            <Button size="lg" asChild>
-              <Link href="#services">
-                Our Services <ArrowRight className="ml-2" />
-              </Link>
-            </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="#contact">
                 Explore more <ArrowRight className="ml-2" />
