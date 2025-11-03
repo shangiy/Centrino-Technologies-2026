@@ -17,9 +17,9 @@ export function HeroSection() {
             </span>
           </h1>
           <p className="max-w-prose text-center text-lg text-muted-foreground md:text-left">
-            We combine the power of React, Tailwind CSS, and Spline to craft
-            immersive and visually captivating web experiences that push the
-            boundaries of digital innovation.
+            We empower financial institutions with innovative software
+            solutions to simplify complex needs, enhance customer experiences,
+            and drive growth.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
             <Button size="lg" variant="outline" asChild>
