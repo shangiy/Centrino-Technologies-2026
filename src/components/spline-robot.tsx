@@ -1,11 +1,8 @@
 "use client";
 
 import React, { Suspense } from 'react';
-import dynamic from 'next/dynamic';
 
-const Spline = dynamic(() => import('@splinetool/react-spline'), {
-  ssr: false,
-});
+const Spline = React.lazy(() => import('@splinetool/react-spline'));
 
 
 export function SplineRobot() {
