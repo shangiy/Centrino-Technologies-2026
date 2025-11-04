@@ -3,9 +3,12 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { SplineRobotWrapper } from '@/components/spline-robot-wrapper';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function HeroSection() {
+  const robotImage = PlaceHolderImages.find((img) => img.id === '2');
+
   return (
     <section id="home" className="container relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -z-10 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-[150px]" />
@@ -30,7 +33,15 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-[400px] w-full md:h-full">
-          <SplineRobotWrapper />
+          {robotImage && (
+            <Image
+              src={robotImage.imageUrl}
+              alt={robotImage.description}
+              fill
+              className="object-contain"
+              data-ai-hint={robotImage.imageHint}
+            />
+          )}
           <div className="absolute bottom-4 right-4">
             <Button size="lg" asChild>
               <Link href="#services">
