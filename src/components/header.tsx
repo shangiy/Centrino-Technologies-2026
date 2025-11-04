@@ -14,7 +14,10 @@ const navLinks = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-white">
+    <header
+      className="sticky top-0 z-50 w-full border-b bg-cover bg-center"
+      style={{ backgroundImage: "url('/header_Bg.png')" }}
+    >
       <div className="container flex h-20 items-center">
         <Link href="#home" className="mr-6 flex items-center space-x-2">
           <Image
