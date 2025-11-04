@@ -23,9 +23,6 @@ export function Header() {
             width={120}
             height={120}
           />
-          <span className="hidden font-bold sm:inline-block font-headline">
-            CentrinoTech
-          </span>
         </Link>
         <nav className="hidden flex-1 items-center justify-center space-x-6 text-base font-medium md:flex">
           {navLinks.map(({ href, label }) => (
