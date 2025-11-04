@@ -18,7 +18,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="#home" className="mr-6 flex items-center space-x-2">
           <Image
-            src="/clear-LOGO.png"
+            src="/logo.png"
             alt="centrino technologies ltd"
             width={40}
             height={40}
