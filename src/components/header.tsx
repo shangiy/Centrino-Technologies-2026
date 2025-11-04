@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#home', label: 'Home' },
@@ -17,7 +17,12 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
         <Link href="#home" className="mr-6 flex items-center space-x-2">
-          <Logo />
+          <Image
+            src="/clear-LOGO.png"
+            alt="centrino technologies ltd"
+            width={40}
+            height={40}
+          />
           <span className="hidden font-bold sm:inline-block font-headline">
             CentrinoTech
           </span>
