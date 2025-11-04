@@ -43,7 +43,7 @@ export function HeroSection() {
             />
           )}
           <div className="absolute bottom-4 right-4">
-            <Button size="lg" asChild>
+            <Button size="lg" asChild className="rounded-full">
               <Link href="#services">
                 Our services <ArrowRight className="ml-2" />
               </Link>
