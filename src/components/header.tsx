@@ -5,8 +5,8 @@ import { Menu } from 'lucide-react';
 import Image from 'next/image';
 
 const navLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
   { href: '#services', label: 'Services' },
   { href: '#career', label: 'Career' },
   { href: '#contact', label: 'Contact' },
@@ -19,7 +19,7 @@ export function Header() {
       style={{ backgroundImage: "url('/header_Bg.png')" }}
     >
       <div className="container flex h-20 items-center">
-        <Link href="#home" className="mr-6 flex items-center space-x-2">
+        <Link href="/" className="mr-6 flex items-center space-x-2">
           <Image
             src="/logo.png"
             alt="centrino technologies ltd"
