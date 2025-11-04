@@ -32,7 +32,7 @@ export function Header() {
             <Link
               key={label}
               href={href}
-              className="text-foreground transition-colors hover:text-accent"
+              className="text-black transition-colors hover:text-[#982461]"
             >
               {label}
             </Link>
@@ -60,7 +60,7 @@ export function Header() {
               </nav>
             </SheetContent>
           </Sheet>
-          <Button asChild className="hidden rounded-full md:flex">
+          <Button asChild className="hidden rounded-full md:flex" style={{ backgroundColor: '#982461' }}>
             <Link href="#contact">Contact us</Link>
           </Button>
         </div>
