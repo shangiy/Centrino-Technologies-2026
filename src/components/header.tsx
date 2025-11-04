@@ -20,8 +20,8 @@ export function Header() {
           <Image
             src="/logo.png"
             alt="centrino technologies ltd"
-            width={40}
-            height={40}
+            width={120}
+            height={120}
           />
           <span className="hidden font-bold sm:inline-block font-headline">
             CentrinoTech
