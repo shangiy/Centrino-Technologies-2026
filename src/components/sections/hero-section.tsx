@@ -3,19 +3,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import dynamic from 'next/dynamic';
-import { Skeleton } from '@/components/ui/skeleton';
-
-const SplineRobot = dynamic(
-  () =>
-    import('@/components/spline-robot').then((mod) => ({
-      default: mod.SplineRobot,
-    })),
-  {
-    loading: () => <Skeleton className="h-full w-full" />,
-    ssr: false,
-  }
-);
+import { SplineRobotWrapper } from '@/components/spline-robot-wrapper';
 
 export function HeroSection() {
   return (
@@ -42,7 +30,7 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-[400px] w-full md:h-full">
-          <SplineRobot />
+          <SplineRobotWrapper />
           <div className="absolute bottom-4 right-4">
             <Button size="lg" asChild>
               <Link href="#services">
