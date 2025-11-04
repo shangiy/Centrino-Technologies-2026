@@ -1,6 +1,13 @@
 import Image from 'next/image';
 
 export default function AboutPage() {
+  const stats = [
+    { value: '100+', label: 'Projects' },
+    { value: '50+', label: 'Clients' },
+    { value: '30+', label: 'Team Members' },
+    { value: '10+', label: 'Awards' },
+  ];
+
   return (
     <div className="bg-white text-gray-800">
       <header className="py-12 bg-gray-50">
@@ -40,6 +47,21 @@ export default function AboutPage() {
           </div>
         </div>
       </main>
+
+      <section className="py-16 bg-primary text-primary-foreground">
+        <div className="container mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            {stats.map((stat) => (
+              <div key={stat.label}>
+                <h3 className="text-5xl font-bold">{stat.value}</h3>
+                <p className="text-lg mt-2 text-primary-foreground/80">
+                  {stat.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
