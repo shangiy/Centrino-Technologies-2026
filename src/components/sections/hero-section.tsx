@@ -1,7 +1,21 @@
-import { SplineRobot } from '@/components/spline-robot';
+"use client";
+
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
+import { Skeleton } from '@/components/ui/skeleton';
+
+const SplineRobot = dynamic(
+  () =>
+    import('@/components/spline-robot').then((mod) => ({
+      default: mod.SplineRobot,
+    })),
+  {
+    loading: () => <Skeleton className="h-full w-full" />,
+    ssr: false,
+  }
+);
 
 export function HeroSection() {
   return (
