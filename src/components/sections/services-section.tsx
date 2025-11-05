@@ -138,8 +138,8 @@ export function ServicesSection() {
                 key={service.title}
                 className="md:basis-1/2 lg:basis-1/3"
               >
-                <div className="p-1">
-                  <Card className="h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
+                <div className="p-1 h-full">
+                  <Card className="flex flex-col h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
                     <CardHeader className="p-0">
                       {serviceImage && (
                         <Image
@@ -152,7 +152,7 @@ export function ServicesSection() {
                         />
                       )}
                     </CardHeader>
-                    <CardContent className="p-6 space-y-2">
+                    <CardContent className="p-6 space-y-2 flex-grow">
                       <CardTitle className="font-bold text-xl">
                         {service.title}
                       </CardTitle>
