@@ -30,7 +30,7 @@ export function HeroSection() {
             and drive growth.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row">
-            <Button size="lg" variant="outline" asChild>
+            <Button size="lg" variant="outline" asChild className="rounded-full">
               <Link href="#contact">
                 Explore more <ArrowRight className="ml-2" />
               </Link>
