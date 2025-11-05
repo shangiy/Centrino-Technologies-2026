@@ -1,16 +1,59 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu } from 'lucide-react';
+import { ChevronDown, Menu } from 'lucide-react';
 import Image from 'next/image';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
+import { cn } from '@/lib/utils';
 
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
-  { href: '#services', label: 'Services' },
   { href: '#career', label: 'Career' },
   { href: '#contact', label: 'Contact' },
 ];
+
+const servicesLinks = [
+  'Core Banking',
+  'Mobile Banking',
+  'Agency Banking',
+  'SMS Communication',
+  'EDMS',
+  'E-Board',
+  'Performance Management System',
+  'Members Portal',
+  'Online Loan Form Submission',
+  'E-Guarantor ship',
+  'ICT Consultancy',
+  'Training',
+];
+
+function NavLink({
+  href,
+  label,
+  className,
+}: {
+  href: string;
+  label: string;
+  className?: string;
+}) {
+  return (
+    <Link
+      href={href}
+      className={cn(
+        'text-black transition-colors hover:text-[#982461]',
+        className
+      )}
+    >
+      {label}
+    </Link>
+  );
+}
 
 export function Header() {
   return (
@@ -29,14 +72,27 @@ export function Header() {
         </Link>
         <nav className="hidden flex-1 items-center justify-center space-x-6 text-base font-medium md:flex">
           {navLinks.map(({ href, label }) => (
-            <Link
-              key={label}
-              href={href}
-              className="text-black transition-colors hover:text-[#982461]"
-            >
-              {label}
-            </Link>
+            <NavLink key={label} href={href} label={label} />
           ))}
+          <DropdownMenu>
+            <DropdownMenuTrigger className="flex items-center text-black transition-colors hover:text-[#982461] focus:outline-none">
+              Services <ChevronDown className="ml-1 h-4 w-4" />
+            </DropdownMenuTrigger>
+            <DropdownMenuContent className="w-96 p-4">
+              <div className="grid grid-cols-2 gap-x-8 gap-y-2">
+                {servicesLinks.map((service) => (
+                  <DropdownMenuItem key={service} asChild>
+                    <Link
+                      href="#"
+                      className="text-sm text-black hover:text-[#982461]"
+                    >
+                      {service}
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </div>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Sheet>
@@ -57,10 +113,30 @@ export function Header() {
                     {label}
                   </Link>
                 ))}
+                 <DropdownMenu>
+                  <DropdownMenuTrigger className="flex items-center rounded-lg px-3 py-2 text-lg font-medium transition-colors hover:bg-muted focus:outline-none">
+                    Services <ChevronDown className="ml-1 h-4 w-4" />
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent className="w-80 p-4">
+                     <div className="grid grid-cols-1 gap-y-2">
+                      {servicesLinks.map((service) => (
+                        <DropdownMenuItem key={service} asChild>
+                          <Link href="#" className="text-sm">
+                            {service}
+                          </Link>
+                        </DropdownMenuItem>
+                      ))}
+                    </div>
+                  </DropdownMenuContent>
+                </DropdownMenu>
               </nav>
             </SheetContent>
           </Sheet>
-          <Button asChild className="hidden rounded-full md:flex" style={{ backgroundColor: '#982461' }}>
+          <Button
+            asChild
+            className="hidden rounded-full md:flex"
+            style={{ backgroundColor: '#982461' }}
+          >
             <Link href="#contact">Contact us</Link>
           </Button>
         </div>
