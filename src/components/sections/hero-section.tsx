@@ -20,9 +20,9 @@ export function HeroSection() {
       <div className="grid min-h-[calc(100vh-4rem)] items-center gap-8 md:grid-cols-2">
         <div className="flex flex-col items-center gap-6 md:items-start">
           <h1 className="text-center font-headline text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl md:text-left">
-            <span className="bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
-              Smarter Tech Solutions for Financial Institutions.
-            </span>
+            Smarter Tech Solutions
+            <br />
+            <span className="text-primary">for Financial Institutions.</span>
           </h1>
           <p className="max-w-prose text-center text-lg text-muted-foreground md:text-left">
             We empower financial institutions with innovative software
