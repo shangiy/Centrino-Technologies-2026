@@ -47,6 +47,24 @@
       "description": "Woman using a smartphone with message icons.",
       "imageUrl": "https://images.unsplash.com/photo-1611252399239-53f069e2c6c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbXMlMjBjb21tdW5pY2F0aW9ufGVufDB8fHx8MTc2MzE4ODk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sms communication"
+    },
+    {
+      "id": "9",
+      "description": "Hands typing on a laptop with digital document icons.",
+      "imageUrl": "https://images.unsplash.com/photo-1587614295999-6c1c13675117?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW5hZ2VtZW50JTIwZG9jdW1lbnRzfGVufDB8fHx8MTc2MzE4OTAwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document management"
+    },
+    {
+      "id": "10",
+      "description": "Woman filling out an online loan form on a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1560520655-5431d6835183?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsb2FuJTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzYzMTg5MDQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "loan application"
+    },
+    {
+      "id": "11",
+      "description": "Two colleagues reviewing and signing documents together.",
+      "imageUrl": "https://images.unsplash.com/photo-1562240020-038006b3359c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlJTIwZ3VhcmFudG9yc2hpcHxlbnwwfHx8fDE3NjMxODkwNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital signature"
     }
   ]
 }

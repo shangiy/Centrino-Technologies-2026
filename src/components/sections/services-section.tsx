@@ -57,6 +57,24 @@ const services = [
     description:
       '**FIKIWA SMS System**\n\n**Bulk Message Sending Capabilities:** Ability to send many SMS messages to multiple recipients at once.\n**Scheduled Messaging:** Feature allowing users to send messages at a later time.',
   },
+  {
+    id: '9',
+    title: 'EDMS',
+    description:
+      'A software solution that facilitates the creation, organization, storage retrieval, and management of digital documents within an organization.',
+  },
+  {
+    id: '10',
+    title: 'Online Loan Form Submission',
+    description:
+      'Streamlined Onboarding: Effortlessly bring new members into the system through a simplified and efficient online onboarding process.\n\n• Digital Forms: Utilize online forms to...',
+  },
+  {
+    id: '11',
+    title: 'E-Guarantor ship',
+    description:
+      'Digital Guarantor Process: Facilitate the electronic submission and approval of guarantor information through an efficient and secure e-guarantorship system....',
+  },
 ];
 
 export function ServicesSection() {
