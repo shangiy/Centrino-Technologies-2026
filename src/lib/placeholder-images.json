@@ -83,6 +83,18 @@
       "description": "A group of diverse hands holding a large gear.",
       "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JlJTIwdmFsdWVzfGVufDB8fHx8MTc2MzA5NTAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "core values"
+    },
+    {
+      "id": "15",
+      "description": "A businessman in a suit looking up with a city background.",
+      "imageUrl": "https://images.unsplash.com/photo-1560275895-1a8a2e1511a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidXNpbmVzc21hbiUyMGNpdHklMjB2aXNpb258ZW58MHx8fHwxNzY0NTgxMDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "businessman vision"
+    },
+    {
+      "id": "16",
+      "description": "A smiling businesswoman looking to the side.",
+      "imageUrl": "https://images.unsplash.com/photo-1557555187-23d685287bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwYnVzaW5lc3N3b21hbnxlbnwwfHx8fDE3NjQ1ODEwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "businesswoman smile"
     }
   ]
 }
