@@ -39,6 +39,24 @@ const services = [
     description:
       'A software solution designed to enhance the efficiency and collaboration of corporate or organizational boards. It facilitates digital document management, meeting scheduling, secure access controls, electroni...',
   },
+  {
+    id: '6',
+    title: 'Performance Management',
+    description:
+      'A Performance Management System is a strategic approach to aligning individual and team performance with organizational goals. It involves setting clear and Measurable objectives. Providing...',
+  },
+  {
+    id: '7',
+    title: 'Members Portal',
+    description:
+      'Real-time Account Updates: Stay informed with live snapshots of account balances, recent transactions, and detailed account statements. Loan Services: Explore guaranteed loans, track loan...',
+  },
+  {
+    id: '8',
+    title: 'SMS Communication',
+    description:
+      '**FIKIWA SMS System**\n\n**Bulk Message Sending Capabilities:** Ability to send many SMS messages to multiple recipients at once.\n**Scheduled Messaging:** Feature allowing users to send messages at a later time.',
+  },
 ];
 
 export function ServicesSection() {
@@ -117,4 +135,3 @@ export function ServicesSection() {
     </section>
   );
 }
-

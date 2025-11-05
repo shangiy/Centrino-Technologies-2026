@@ -29,6 +29,24 @@
       "description": "Person looking at financial charts on a computer screen.",
       "imageUrl": "https://images.unsplash.com/photo-1554098415-788601c80aef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaW5hbmNpYWwlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzYyMjU0MzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "financial dashboard"
+    },
+    {
+      "id": "6",
+      "description": "Team analyzing performance charts in a meeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJmb3JtYW5jZSUyMG1hbmFnZW1lbnR8ZW58MHx8fHwxNzYzMTg4ODU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "performance management"
+    },
+    {
+      "id": "7",
+      "description": "Person accessing a members portal on a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBwb3J0YWx8ZW58MHx8fHwxNzYzMTg4ODk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "members portal"
+    },
+    {
+      "id": "8",
+      "description": "Woman using a smartphone with message icons.",
+      "imageUrl": "https://images.unsplash.com/photo-1611252399239-53f069e2c6c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbXMlMjBjb21tdW5pY2F0aW9ufGVufDB8fHx8MTc2MzE4ODk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sms communication"
     }
   ]
 }
