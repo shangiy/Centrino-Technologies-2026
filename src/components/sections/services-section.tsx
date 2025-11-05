@@ -15,6 +15,7 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
+  type CarouselApi,
 } from '@/components/ui/carousel';
 import Image from 'next/image';
 import { Button } from '../ui/button';
@@ -22,6 +23,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Autoplay from 'embla-carousel-autoplay';
 import React from 'react';
 import { DotButton, useDotButton } from '@/components/ui/dot-button';
+import { cn } from '@/lib/utils';
 
 const services = [
   {
@@ -81,17 +83,22 @@ const services = [
   {
     id: '12',
     title: 'ICT Consultancy',
-    description: 'ICT Consultancy offers strategic guidance to organizations in optimizing their Information and Communication Technology (ICT) landscape. This includes strategic technology planning, system...'
+    description:
+      'ICT Consultancy offers strategic guidance to organizations in optimizing their Information and Communication Technology (ICT) landscape. This includes strategic technology planning, system...',
   },
   {
     id: '13',
     title: 'Training',
-    description: 'Hardware Sales Hardware sales involve providing a diverse range of high-quality products, including computers, servers, and peripherals. Key elements include expert advice to assist customers in making...'
-  }
+    description:
+      'Hardware Sales Hardware sales involve providing a diverse range of high-quality products, including computers, servers, and peripherals. Key elements include expert advice to assist customers in making...',
+  },
 ];
 
 export function ServicesSection() {
-    const plugin = React.useRef(
+  const [api, setApi] = React.useState<CarouselApi>();
+  const { selectedIndex, scrollSnaps, onDotButtonClick } = useDotButton(api);
+
+  const plugin = React.useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true })
   );
 
@@ -107,11 +114,11 @@ export function ServicesSection() {
         <p className="mx-auto mt-4 max-w-3xl text-muted-foreground">
           We help financial institutions navigate the digital landscape with
           innovative solutions that enhance member experiences, streamline
-
           operations, and drive sustainable growth.
         </p>
       </div>
       <Carousel
+        setApi={setApi}
         plugins={[plugin.current]}
         onMouseEnter={plugin.current.stop}
         onMouseLeave={plugin.current.reset}
@@ -170,9 +177,16 @@ export function ServicesSection() {
         <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 fill-black" />
         <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 fill-black" />
         <div className="py-2 flex justify-center items-center gap-x-2 mt-4">
-            {services.map((_, index) => (
-              <div key={index} className='h-2 w-2 bg-primary/20 rounded-full' />
-            ))}
+          {scrollSnaps.map((_, index) => (
+            <DotButton
+              key={index}
+              onClick={() => onDotButtonClick(index)}
+              className={cn(
+                'h-2 w-2 rounded-full',
+                index === selectedIndex ? 'bg-primary' : 'bg-primary/20'
+              )}
+            />
+          ))}
         </div>
       </Carousel>
     </section>
