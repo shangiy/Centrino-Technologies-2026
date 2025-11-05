@@ -19,6 +19,9 @@ import {
 import Image from 'next/image';
 import { Button } from '../ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Autoplay from 'embla-carousel-autoplay';
+import React from 'react';
+import { DotButton, useDotButton } from '@/components/ui/dot-button';
 
 const services = [
   {
@@ -88,10 +91,14 @@ const services = [
 ];
 
 export function ServicesSection() {
+    const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true })
+  );
+
   return (
     <section
       id="services"
-      className="container py-24 sm:py-32 scroll-mt-20"
+      className="container pt-24 sm:pt-32 pb-12 sm:pb-16 scroll-mt-20"
     >
       <div className="mb-12 text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
@@ -105,6 +112,9 @@ export function ServicesSection() {
         </p>
       </div>
       <Carousel
+        plugins={[plugin.current]}
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
         opts={{
           align: 'start',
           loop: true,
@@ -159,6 +169,11 @@ export function ServicesSection() {
         </CarouselContent>
         <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 fill-black" />
         <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 fill-black" />
+        <div className="py-2 flex justify-center items-center gap-x-2 mt-4">
+            {services.map((_, index) => (
+              <div key={index} className='h-2 w-2 bg-primary/20 rounded-full' />
+            ))}
+        </div>
       </Carousel>
     </section>
   );
