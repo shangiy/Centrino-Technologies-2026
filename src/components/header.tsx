@@ -78,7 +78,10 @@ export function Header() {
             <DropdownMenuTrigger className="flex items-center text-black transition-colors hover:text-[#982461] focus:outline-none">
               Services <ChevronDown className="ml-1 h-4 w-4" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="w-96 p-4">
+            <DropdownMenuContent
+              className="w-96 rounded-xl bg-cover bg-center p-4"
+              style={{ backgroundImage: "url('/header_Bg.png')" }}
+            >
               <div className="grid grid-cols-2 gap-x-8 gap-y-2">
                 {servicesLinks.map((service) => (
                   <DropdownMenuItem key={service} asChild>
@@ -117,11 +120,14 @@ export function Header() {
                   <DropdownMenuTrigger className="flex items-center rounded-lg px-3 py-2 text-lg font-medium transition-colors hover:bg-muted focus:outline-none">
                     Services <ChevronDown className="ml-1 h-4 w-4" />
                   </DropdownMenuTrigger>
-                  <DropdownMenuContent className="w-80 p-4">
+                  <DropdownMenuContent
+                    className="w-80 rounded-xl bg-cover bg-center p-4"
+                    style={{ backgroundImage: "url('/header_Bg.png')" }}
+                  >
                      <div className="grid grid-cols-1 gap-y-2">
                       {servicesLinks.map((service) => (
                         <DropdownMenuItem key={service} asChild>
-                          <Link href="#" className="text-sm">
+                          <Link href="#" className="text-sm text-black hover:text-[#982461]">
                             {service}
                           </Link>
                         </DropdownMenuItem>
