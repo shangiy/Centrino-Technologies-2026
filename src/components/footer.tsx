@@ -52,7 +52,10 @@ const contactDetails = [
 
 export function Footer() {
   return (
-    <footer className="w-full bg-primary text-primary-foreground">
+    <footer
+      className="w-full text-primary-foreground"
+      style={{ backgroundColor: '#4c0c30' }}
+    >
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* About Us */}
@@ -138,7 +141,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="bg-primary/80">
+      <div style={{ backgroundColor: 'rgba(76, 12, 48, 0.8)' }}>
         <div className="container mx-auto px-4 py-4 text-center text-sm text-primary-foreground/60">
           <p>
             &copy; {new Date().getFullYear()} Centrino Technologies. All rights
