@@ -14,7 +14,7 @@ import Image from 'next/image';
 import { Button } from './ui/button';
 
 const socialLinks = [
-  { icon: Facebook, href: '#', label: 'Facebook' },
+  { icon: Facebook, href: 'https://www.facebook.com/CentrinoTechKE/', label: 'Facebook' },
   { icon: X, href: 'https://x.com/CentrinoTechKE', label: 'X' },
   { icon: Instagram, href: '#', label: 'Instagram' },
   { icon: Linkedin, href: '#', label: 'LinkedIn' },
