@@ -1,3 +1,5 @@
+"use client";
+
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -10,6 +12,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { cn } from '@/lib/utils';
+import { useState } from 'react';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -56,6 +59,8 @@ function NavLink({
 }
 
 export function Header() {
+  const [servicesMenuOpen, setServicesMenuOpen] = useState(false);
+
   return (
     <header
       className="sticky top-0 z-50 w-full border-b bg-cover bg-center"
@@ -74,20 +79,33 @@ export function Header() {
           {navLinks.map(({ href, label }) => (
             <NavLink key={label} href={href} label={label} />
           ))}
-          <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center text-black transition-colors hover:text-[#982461] focus:outline-none">
+          <DropdownMenu
+            open={servicesMenuOpen}
+            onOpenChange={setServicesMenuOpen}
+          >
+            <DropdownMenuTrigger
+              onMouseEnter={() => setServicesMenuOpen(true)}
+              onMouseLeave={() => setServicesMenuOpen(false)}
+              className="flex items-center text-black transition-colors hover:text-[#982461] focus:outline-none"
+            >
               Services <ChevronDown className="ml-1 h-4 w-4" />
             </DropdownMenuTrigger>
             <DropdownMenuContent
+              onMouseEnter={() => setServicesMenuOpen(true)}
+              onMouseLeave={() => setServicesMenuOpen(false)}
               className="w-96 rounded-xl bg-cover bg-center p-4"
               style={{ backgroundImage: "url('/header_Bg.png')" }}
             >
               <div className="grid grid-cols-2 gap-x-8 gap-y-2">
                 {servicesLinks.map((service) => (
-                  <DropdownMenuItem key={service} asChild>
+                  <DropdownMenuItem
+                    key={service}
+                    asChild
+                    className="focus:bg-transparent"
+                  >
                     <Link
                       href="#"
-                      className="text-sm text-black hover:text-[#982461]"
+                      className="text-sm text-black hover:text-[#982461] focus:bg-transparent focus:text-[#982461]"
                     >
                       {service}
                     </Link>
@@ -116,7 +134,7 @@ export function Header() {
                     {label}
                   </Link>
                 ))}
-                 <DropdownMenu>
+                <DropdownMenu>
                   <DropdownMenuTrigger className="flex items-center rounded-lg px-3 py-2 text-lg font-medium transition-colors hover:bg-muted focus:outline-none">
                     Services <ChevronDown className="ml-1 h-4 w-4" />
                   </DropdownMenuTrigger>
@@ -124,10 +142,17 @@ export function Header() {
                     className="w-80 rounded-xl bg-cover bg-center p-4"
                     style={{ backgroundImage: "url('/header_Bg.png')" }}
                   >
-                     <div className="grid grid-cols-1 gap-y-2">
+                    <div className="grid grid-cols-1 gap-y-2">
                       {servicesLinks.map((service) => (
-                        <DropdownMenuItem key={service} asChild>
-                          <Link href="#" className="text-sm text-black hover:text-[#982461]">
+                        <DropdownMenuItem
+                          key={service}
+                          asChild
+                          className="focus:bg-transparent"
+                        >
+                          <Link
+                            href="#"
+                            className="text-sm text-black hover:text-[#982461] focus:bg-transparent focus:text-[#982461]"
+                          >
                             {service}
                           </Link>
                         </DropdownMenuItem>
