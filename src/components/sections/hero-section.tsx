@@ -5,6 +5,16 @@ import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import dynamic from 'next/dynamic';
+import { Skeleton } from '@/components/ui/skeleton';
+
+const SplineScene = dynamic(
+  () => import('@/components/spline-scene').then((mod) => mod.SplineScene),
+  {
+    loading: () => <Skeleton className="h-full w-full" />,
+    ssr: false,
+  }
+);
 
 export function HeroSection() {
   const robotImage = PlaceHolderImages.find((img) => img.id === '2');
@@ -33,15 +43,7 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-[400px] w-full md:h-full">
-          {robotImage && (
-            <Image
-              src={robotImage.imageUrl}
-              alt={robotImage.description}
-              fill
-              className="object-contain"
-              data-ai-hint={robotImage.imageHint}
-            />
-          )}
+          <SplineScene />
           <div className="absolute bottom-4 right-4">
             <Button size="lg" asChild className="rounded-full">
               <Link href="#services">
