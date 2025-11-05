@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster";
+import { TopBar } from '@/components/top-bar';
 
 export const metadata: Metadata = {
   title: 'Centrino Technologies 2026',
@@ -35,6 +36,7 @@ export default function RootLayout({
           'min-h-screen bg-background font-body antialiased'
         )}
       >
+        <TopBar />
         <Header />
         <main>{children}</main>
         <Footer />
