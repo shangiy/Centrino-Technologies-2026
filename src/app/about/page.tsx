@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { StatsSection } from '@/components/sections/stats-section';
+import { PhilosophySection } from '@/components/sections/philosophy-section';
 
 export default function AboutPage() {
   return (
@@ -43,6 +44,7 @@ export default function AboutPage() {
       </main>
 
       <StatsSection />
+      <PhilosophySection />
     </div>
   );
 }
