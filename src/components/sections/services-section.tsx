@@ -75,6 +75,16 @@ const services = [
     description:
       'Digital Guarantor Process: Facilitate the electronic submission and approval of guarantor information through an efficient and secure e-guarantorship system....',
   },
+  {
+    id: '12',
+    title: 'ICT Consultancy',
+    description: 'ICT Consultancy offers strategic guidance to organizations in optimizing their Information and Communication Technology (ICT) landscape. This includes strategic technology planning, system...'
+  },
+  {
+    id: '13',
+    title: 'Training',
+    description: 'Hardware Sales Hardware sales involve providing a diverse range of high-quality products, including computers, servers, and peripherals. Key elements include expert advice to assist customers in making...'
+  }
 ];
 
 export function ServicesSection() {
