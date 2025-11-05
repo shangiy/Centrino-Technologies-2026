@@ -1,35 +1,43 @@
+
+'use client';
+
 import {
   Card,
+  CardContent,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { BrainCircuit, CloudCog, Code2, ServerCog } from 'lucide-react';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
+import Image from 'next/image';
+import { Button } from '../ui/button';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const services = [
   {
-    icon: <Code2 className="h-10 w-10 text-accent" />,
-    title: 'Web Development',
+    id: '3',
+    title: 'Mobile Banking',
     description:
-      'We build fast, responsive, and scalable web applications using modern frameworks like React and Next.js.',
+      '**PesaPepe Mobile Banking:** Pesapepe Mobile Banking offers multiple access points, including: \n\n**USSD:** This is a menu-driven solution accessible through our primary shared code, *879#, and a...',
   },
   {
-    icon: <BrainCircuit className="h-10 w-10 text-accent" />,
-    title: 'UI/UX & 3D Design',
+    id: '4',
+    title: 'Agency Banking',
     description:
-      'Our design team specializes in creating intuitive user interfaces and immersive 3D experiences with tools like Spline.',
+      '**Balance Inquiry:** Empower members to conveniently check their account balances. \n\n**Mini Statement:** Provide concise summaries of recent account transactions for enhanced financial...',
   },
   {
-    icon: <ServerCog className="h-10 w-10 text-accent" />,
-    title: 'Backend Solutions',
+    id: '5',
+    title: 'E-Board',
     description:
-      'Robust and secure backend systems tailored to your needs, ensuring your application runs smoothly.',
-  },
-  {
-    icon: <CloudCog className="h-10 w-10 text-accent" />,
-    title: 'Cloud & DevOps',
-    description:
-      'Streamline your development and deployment processes with our expert cloud infrastructure and DevOps services.',
+      'A software solution designed to enhance the efficiency and collaboration of corporate or organizational boards. It facilitates digital document management, meeting scheduling, secure access controls, electroni...',
   },
 ];
 
@@ -41,29 +49,72 @@ export function ServicesSection() {
     >
       <div className="mb-12 text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-          Our Services
+          Services We Provide
         </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          We offer a comprehensive suite of services to bring your digital
-          vision to life.
+        <p className="mx-auto mt-4 max-w-3xl text-muted-foreground">
+          We help financial institutions navigate the digital landscape with
+          innovative solutions that enhance member experiences, streamline
+
+          operations, and drive sustainable growth.
         </p>
       </div>
-      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-        {services.map((service) => (
-          <Card
-            key={service.title}
-            className="transform-gpu border-2 border-transparent bg-secondary/50 transition-all duration-300 hover:-translate-y-2 hover:border-accent"
-          >
-            <CardHeader className="items-center text-center">
-              <div className="rounded-full bg-primary p-4">{service.icon}</div>
-              <CardTitle className="pt-4 font-headline">
-                {service.title}
-              </CardTitle>
-              <CardDescription>{service.description}</CardDescription>
-            </CardHeader>
-          </Card>
-        ))}
-      </div>
+      <Carousel
+        opts={{
+          align: 'start',
+          loop: true,
+        }}
+        className="w-full"
+      >
+        <CarouselContent>
+          {services.map((service) => {
+            const serviceImage = PlaceHolderImages.find(
+              (img) => img.id === service.id
+            );
+            return (
+              <CarouselItem
+                key={service.title}
+                className="md:basis-1/2 lg:basis-1/3"
+              >
+                <div className="p-1">
+                  <Card className="h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
+                    <CardHeader className="p-0">
+                      {serviceImage && (
+                        <Image
+                          src={serviceImage.imageUrl}
+                          alt={serviceImage.description}
+                          width={600}
+                          height={400}
+                          className="w-full h-auto object-cover"
+                          data-ai-hint={serviceImage.imageHint}
+                        />
+                      )}
+                    </CardHeader>
+                    <CardContent className="p-6 space-y-2">
+                      <CardTitle className="font-bold text-xl">
+                        {service.title}
+                      </CardTitle>
+                      <CardDescription className="text-sm text-muted-foreground whitespace-pre-wrap">
+                        {service.description}
+                      </CardDescription>
+                    </CardContent>
+                    <CardFooter className="p-6 pt-0">
+                      <Button
+                        className="w-full"
+                        style={{ backgroundColor: '#982461' }}
+                      >
+                        Learn More
+                      </Button>
+                    </CardFooter>
+                  </Card>
+                </div>
+              </CarouselItem>
+            );
+          })}
+        </CarouselContent>
+        <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 fill-black" />
+        <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 fill-black" />
+      </Carousel>
     </section>
   );
 }
+

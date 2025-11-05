@@ -11,6 +11,24 @@
       "description": "Futuristic robot in a modern setting",
       "imageUrl": "https://images.unsplash.com/photo-1625314876522-a908c4c01167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdXR1cmlzdGljJTIwcm9ib3R8ZW58MHx8fHwxNzYyMjQwOTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "futuristic robot"
+    },
+    {
+      "id": "3",
+      "description": "Person using mobile banking on a smartphone with a credit card.",
+      "imageUrl": "https://images.unsplash.com/photo-1681826291722-70bd7e9e6fc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBiYW5raW5nfGVufDB8fHx8MTc2MjMzODY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile banking"
+    },
+    {
+      "id": "4",
+      "description": "Person using a laptop for online banking.",
+      "imageUrl": "https://images.unsplash.com/photo-1656189368832-43a6dd24f18f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhZ2VuY3klMjBiYW5raW5nfGVufDB8fHx8MTc2MjM0MTUxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "agency banking"
+    },
+    {
+      "id": "5",
+      "description": "Person looking at financial charts on a computer screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1554098415-788601c80aef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaW5hbmNpYWwlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzYyMjU0MzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial dashboard"
     }
   ]
 }
