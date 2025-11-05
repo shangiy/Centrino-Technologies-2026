@@ -7,6 +7,7 @@ import {
   MapPin,
   Clock,
   Phone,
+  X,
 } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -14,7 +15,7 @@ import { Button } from './ui/button';
 
 const socialLinks = [
   { icon: Facebook, href: '#', label: 'Facebook' },
-  { icon: Twitter, href: '#', label: 'Twitter' },
+  { icon: X, href: 'https://x.com/CentrinoTechKE', label: 'X' },
   { icon: Instagram, href: '#', label: 'Instagram' },
   { icon: Linkedin, href: '#', label: 'LinkedIn' },
 ];
@@ -76,7 +77,7 @@ export function Footer() {
                   className="bg-primary-foreground/10 hover:bg-primary-foreground/20 rounded-full"
                   asChild
                 >
-                  <a href={href} aria-label={label}>
+                  <a href={href} aria-label={label} target="_blank" rel="noopener noreferrer">
                     <Icon className="h-5 w-5 text-primary-foreground" />
                   </a>
                 </Button>
