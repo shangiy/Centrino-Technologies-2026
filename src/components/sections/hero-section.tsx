@@ -18,7 +18,7 @@ export function HeroSection() {
     <section id="home" className="container relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -z-10 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-[150px]" />
       <div className="grid min-h-[calc(100vh-4rem)] items-center gap-8 md:grid-cols-2">
-        <div className="flex flex-col items-center gap-6 md:items-start">
+        <div className="flex flex-col items-center gap-6 md:items-start md:pl-12">
           <h1 className="text-center font-headline text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl md:text-left">
             Smarter Tech Solutions
             <br />
