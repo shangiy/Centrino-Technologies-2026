@@ -191,15 +191,7 @@ export function Footer() {
         <div className="container mx-auto px-4 py-4 text-center text-sm text-primary-foreground/60">
           <p>
             &copy; {new Date().getFullYear()} Centrino Technologies. All rights
-            reserved. | Site by{' '}
-            <a
-              href="http://wanjikuportfolio.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline"
-            >
-              wanjikuportfolio.com
-            </a>
+            reserved.
           </p>
         </div>
       </div>
