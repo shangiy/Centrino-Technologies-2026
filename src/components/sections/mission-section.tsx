@@ -1,6 +1,5 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
-import { WavySeparator } from '../ui/wavy-separator';
 
 export function MissionSection() {
   const missionImage = PlaceHolderImages.find((img) => img.id === '16');

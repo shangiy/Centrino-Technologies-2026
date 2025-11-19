@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { WavySeparator } from '../ui/wavy-separator';
 
 export function PhilosophySection() {
   return (

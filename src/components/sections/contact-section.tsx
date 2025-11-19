@@ -9,7 +9,6 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
-import { WavySeparator } from "../ui/wavy-separator";
 
 function SubmitButton() {
   const { pending } = useFormStatus();

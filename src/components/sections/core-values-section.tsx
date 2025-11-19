@@ -1,6 +1,5 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
-import { WavySeparator } from '../ui/wavy-separator';
 
 export function CoreValuesSection() {
   const coreValuesImage = PlaceHolderImages.find((img) => img.id === '14');
