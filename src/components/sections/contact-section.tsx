@@ -45,8 +45,8 @@ export function ContactSection() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="container py-24 sm:py-32 scroll-mt-20 relative pt-44">
-      <WavySeparator />
+    <section id="contact" className="container py-24 sm:py-32 scroll-mt-20 relative">
+      
       <div className="grid gap-12 md:grid-cols-2">
         <div className="space-y-4 md:pl-12">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">

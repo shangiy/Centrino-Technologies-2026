@@ -21,10 +21,10 @@ export function StatsSection() {
   return (
     <section
       ref={ref}
-      className="py-20 bg-cover bg-fixed bg-center relative pt-44"
+      className="py-20 bg-cover bg-fixed bg-center relative"
       style={{ backgroundImage: "url('/stat_counter.png')" }}
     >
-      <WavySeparator />
+      
       <div className="container mx-auto">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
           {stats.map((stat) => (

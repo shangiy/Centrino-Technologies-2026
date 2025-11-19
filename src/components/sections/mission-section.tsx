@@ -6,8 +6,8 @@ export function MissionSection() {
   const missionImage = PlaceHolderImages.find((img) => img.id === '16');
 
   return (
-    <section className="text-white relative pt-24">
-      <WavySeparator />
+    <section className="text-white relative">
+      
       <div className="grid md:grid-cols-2">
         <div
           className="flex flex-col justify-center p-12"

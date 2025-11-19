@@ -6,14 +6,14 @@ export function CoreValuesSection() {
   const coreValuesImage = PlaceHolderImages.find((img) => img.id === '14');
   return (
     <section
-      className="py-16 sm:py-24 text-primary-foreground relative pt-44"
+      className="py-16 sm:py-24 text-primary-foreground relative"
       style={{
         background:
           'linear-gradient(to right, #4c0c30, #6d1a4a), url("/your-bg-image.png")',
         backgroundColor: '#4c0c30',
       }}
     >
-      <WavySeparator />
+      
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {coreValuesImage && (
