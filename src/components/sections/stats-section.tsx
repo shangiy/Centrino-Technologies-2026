@@ -3,7 +3,6 @@
 
 import { useInView } from 'react-intersection-observer';
 import CountUp from 'react-countup';
-import { WavySeparator } from '../ui/wavy-separator';
 
 const stats = [
   { value: 100, label: 'Projects', suffix: '+' },
