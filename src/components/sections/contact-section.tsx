@@ -9,6 +9,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { WavySeparator } from "../ui/wavy-separator";
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -44,7 +45,8 @@ export function ContactSection() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="container py-24 sm:py-32 scroll-mt-20">
+    <section id="contact" className="container py-24 sm:py-32 scroll-mt-20 relative pt-44">
+      <WavySeparator />
       <div className="grid gap-12 md:grid-cols-2">
         <div className="space-y-4 md:pl-12">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">

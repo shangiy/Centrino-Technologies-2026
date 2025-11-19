@@ -1,10 +1,12 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
+import { WavySeparator } from '../ui/wavy-separator';
 
 export function VisionSection() {
   const visionImage = PlaceHolderImages.find((img) => img.id === '15');
   return (
-    <section className="text-white">
+    <section className="text-white relative pt-24">
+      <WavySeparator />
       <div className="grid md:grid-cols-2">
         <div className="relative">
           {visionImage && (

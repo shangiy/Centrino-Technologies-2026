@@ -1,11 +1,13 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
+import { WavySeparator } from '../ui/wavy-separator';
 
 export function MissionSection() {
   const missionImage = PlaceHolderImages.find((img) => img.id === '16');
 
   return (
-    <section className="text-white">
+    <section className="text-white relative pt-24">
+      <WavySeparator />
       <div className="grid md:grid-cols-2">
         <div
           className="flex flex-col justify-center p-12"

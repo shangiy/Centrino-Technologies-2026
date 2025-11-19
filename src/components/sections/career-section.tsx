@@ -1,9 +1,11 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { WavySeparator } from '../ui/wavy-separator';
 
 export function CareerSection() {
   return (
-    <section id="career" className="py-24 sm:py-32 scroll-mt-20 bg-secondary/30">
+    <section id="career" className="py-24 sm:py-32 scroll-mt-20 bg-secondary/30 relative pt-44">
+      <WavySeparator />
       <div className="container text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
           Join Our Team of Innovators

@@ -1,10 +1,12 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { WavySeparator } from '../ui/wavy-separator';
 
 export function PhilosophySection() {
   return (
-    <section className="bg-background text-foreground py-16 sm:py-24">
+    <section className="bg-background text-foreground py-16 sm:py-24 relative pt-44">
+      <WavySeparator />
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">

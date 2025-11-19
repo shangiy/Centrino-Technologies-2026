@@ -106,10 +106,10 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="scroll-mt-20"
+      className="scroll-mt-20 relative pt-24"
     >
       <WavySeparator />
-      <div className='container pt-32 sm:pt-48 pb-12 sm:pb-16'>
+      <div className='container pt-12 sm:pt-16 pb-12 sm:pb-16'>
       <div className="mb-12 text-center">
           <div className="flex items-center justify-center gap-2">
             <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
