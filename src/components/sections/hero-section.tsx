@@ -4,7 +4,6 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
-import { WavySeparator } from '../ui/wavy-separator';
 
 const SplineScene = dynamic(
   () => import('@/components/spline-scene').then((mod) => mod.SplineScene),
@@ -16,7 +15,7 @@ const SplineScene = dynamic(
 
 export function HeroSection() {
   return (
-    <section id="home" className="container relative overflow-hidden pt-24">
+    <section id="home" className="container relative overflow-hidden pt-24 pb-20">
       
       <div className="absolute top-1/2 left-1/2 -z-10 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-[150px]" />
       <div className="grid min-h-[calc(100vh-4rem)] items-center gap-8 md:grid-cols-2">
@@ -54,6 +53,18 @@ export function HeroSection() {
             </Button>
           </div>
         </div>
+      </div>
+      <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+        <svg
+          viewBox="0 0 1440 200"
+          xmlns="http://www.w3.org/2000/svg"
+          className="relative block w-full h-[200px]"
+        >
+          <path
+            d="M0,80 C150,20 250,150 480,80 S750,-20 960,80 S1250,180 1440,80 L1440,200 L0,200 Z"
+            className="fill-background"
+          />
+        </svg>
       </div>
     </section>
   );
