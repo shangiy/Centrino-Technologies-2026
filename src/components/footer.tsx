@@ -73,9 +73,27 @@ const contactDetails = [
 export function Footer() {
   return (
     <footer
-      className="w-full text-primary-foreground"
+      className="w-full text-primary-foreground relative pt-20"
       style={{ backgroundColor: '#4c0c30' }}
     >
+      <div className="absolute top-0 left-0 w-full overflow-hidden leading-none">
+        <svg
+          viewBox="0 0 1440 100"
+          xmlns="http://www.w3.org/2000/svg"
+          className="relative block w-full h-[100px]"
+        >
+          <path
+            d="M0,50 C288,150 576,-50 864,50 C1152,150 1440,-50 1440,50 L1440,100 L0,100 Z"
+            className="fill-accent"
+          ></path>
+          <path
+            d="M0,50 C288,150 576,-50 864,50 C1152,150 1440,-50 1440,50"
+            fill="none"
+            stroke="hsl(var(--primary))"
+            strokeWidth="2"
+          ></path>
+        </svg>
+      </div>
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* About Us */}
@@ -173,7 +191,15 @@ export function Footer() {
         <div className="container mx-auto px-4 py-4 text-center text-sm text-primary-foreground/60">
           <p>
             &copy; {new Date().getFullYear()} Centrino Technologies. All rights
-            reserved.
+            reserved. | Site by{' '}
+            <a
+              href="http://wanjikuportfolio.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              wanjikuportfolio.com
+            </a>
           </p>
         </div>
       </div>
