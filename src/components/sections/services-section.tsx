@@ -24,6 +24,7 @@ import Autoplay from 'embla-carousel-autoplay';
 import React from 'react';
 import { DotButton, useDotButton } from '@/components/ui/dot-button';
 import { cn } from '@/lib/utils';
+import { WavySeparator } from '../ui/wavy-separator';
 
 const services = [
   {
@@ -105,12 +106,18 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="container pt-24 sm:pt-32 pb-12 sm:pb-16 scroll-mt-20"
+      className="scroll-mt-20"
     >
+      <WavySeparator />
+      <div className='container pt-24 sm:pt-32 pb-12 sm:pb-16'>
       <div className="mb-12 text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-          Services We Provide
-        </h2>
+          <div className="flex items-center justify-center gap-2">
+            <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
+            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+              OUR SERVICES
+            </h2>
+            <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
+          </div>
         <p className="mx-auto mt-4 max-w-3xl text-muted-foreground">
           We help financial institutions navigate the digital landscape with
           innovative solutions that enhance member experiences, streamline
@@ -150,6 +157,7 @@ export function ServicesSection() {
                           className="w-full h-auto object-cover"
                           data-ai-hint={serviceImage.imageHint}
                         />
+
                       )}
                     </CardHeader>
                     <CardContent className="p-6 space-y-2 flex-grow">
@@ -189,6 +197,7 @@ export function ServicesSection() {
           ))}
         </div>
       </Carousel>
+      </div>
     </section>
   );
 }
