@@ -7,7 +7,7 @@ export function WavySeparator() {
         className="relative block w-full h-[120px]"
       >
         <path
-          d="M0,50 C150,-100 300,150 450,50 C600,-50 750,150 900,50 C1050,-50 1200,150 1350,50 C1400,20 1440,80 1440,50"
+          d="M0,80 C360,0 1080,0 1440,80"
           stroke="#962562"
           strokeWidth="6"
           fill="none"
