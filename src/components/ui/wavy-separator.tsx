@@ -7,9 +7,9 @@ export function WavySeparator() {
         className="w-full h-auto"
       >
         <path
-          d="M0,55 C240,0 240,110 480,55 C720,0 720,110 960,55 C1200,0 1200,110 1440,55"
+          d="M0,55 C240,-15 240,125 480,55 C720,-15 720,125 960,55 C1200,-15 1200,125 1440,55"
           stroke="#962562"
-          strokeWidth="3"
+          strokeWidth="6"
           fill="none"
         />
       </svg>
