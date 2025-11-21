@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from './ui/button';
+import { cn } from '@/lib/utils';
 
 // Custom X/Twitter icon as an inline SVG to match the user's image
 const XIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -121,7 +122,10 @@ export function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
-                    className="text-sm text-primary-foreground/80 hover:text-primary-foreground hover:underline"
+                    className={cn(
+                      'text-sm text-primary-foreground/80 hover:text-primary-foreground hover:underline',
+                      (label === 'Our Mission') && 'animate-gradient-text !text-transparent'
+                    )}
                   >
                     {label}
                   </Link>
@@ -138,7 +142,13 @@ export function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
-                    className="text-sm text-primary-foreground/80 hover:text-primary-foreground hover:underline"
+                    className={cn(
+                      'text-sm text-primary-foreground/80 hover:text-primary-foreground hover:underline',
+                      (label === 'FAQs' ||
+                        label === 'Privacy Policy' ||
+                        label === 'Terms of Service') &&
+                        'animate-gradient-text !text-transparent'
+                    )}
                   >
                     {label}
                   </Link>
