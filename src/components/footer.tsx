@@ -31,7 +31,11 @@ const socialLinks = [
     label: 'Facebook',
   },
   { icon: XIcon, href: 'https://x.com/CentrinoTechKE', label: 'X' },
-  { icon: Instagram, href: '#', label: 'Instagram' },
+  {
+    icon: Instagram,
+    href: 'https://www.instagram.com/centrinotech/',
+    label: 'Instagram',
+  },
   {
     icon: Linkedin,
     href: 'https://ke.linkedin.com/company/centrino-technologies-limited',
