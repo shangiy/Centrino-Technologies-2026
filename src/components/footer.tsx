@@ -52,7 +52,7 @@ const usefulLinks = [
 
 const legalLinks = [
   { href: '#', label: 'FAQs' },
-  { href: '#', label: 'Privacy Policy' },
+  { href: '/privacy-policy', label: 'Privacy Policy' },
   { href: '#', label: 'Terms of Service' },
 ];
 
