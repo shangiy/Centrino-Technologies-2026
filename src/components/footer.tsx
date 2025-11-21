@@ -77,7 +77,7 @@ const contactDetails = [
 export function Footer() {
   return (
     <footer
-      className="w-full text-primary-foreground relative pt-20"
+      className="w-full text-primary-foreground pt-20"
       style={{ backgroundColor: '#4c0c30' }}
     >
       <div className="container mx-auto px-4 py-12">
