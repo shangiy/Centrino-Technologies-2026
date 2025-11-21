@@ -27,7 +27,7 @@ const XIcon = (props: React.SVGProps<SVGSVGElement>) => (
 const socialLinks = [
   {
     icon: Facebook,
-    href: 'https://www.facebook.com/CentrinoTechKE/',
+    href: 'https://web.facebook.com/CentrinoTechKE/',
     label: 'Facebook',
   },
   { icon: XIcon, href: 'https://x.com/CentrinoTechKE', label: 'X' },
