@@ -95,6 +95,42 @@
       "description": "A smiling businesswoman looking to the side.",
       "imageUrl": "https://images.unsplash.com/photo-1557555187-23d685287bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwYnVzaW5lc3N3b21hbnxlbnwwfHx8fDE3NjQ1ODEwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "businesswoman smile"
+    },
+    {
+      "id": "17",
+      "description": "A modern bank interior.",
+      "imageUrl": "/core-banking.png",
+      "imageHint": "bank interior"
+    },
+    {
+      "id": "18",
+      "description": "A person using a mobile banking app.",
+      "imageUrl": "/mobile-banking.png",
+      "imageHint": "mobile banking"
+    },
+    {
+      "id": "19",
+      "description": "An agent assisting a customer at a kiosk.",
+      "imageUrl": "/Agency-banking.png",
+      "imageHint": "agency banking"
+    },
+    {
+      "id": "20",
+      "description": "A phone displaying SMS notifications.",
+      "imageUrl": "/SMS-Communication.png",
+      "imageHint": "sms notification"
+    },
+    {
+      "id": "21",
+      "description": "A digital archive of documents.",
+      "imageUrl": "/EDMS.png",
+      "imageHint": "digital archive"
+    },
+    {
+      "id": "22",
+      "description": "A board meeting with members using tablets.",
+      "imageUrl": "/E-Board.png",
+      "imageHint": "digital meeting"
     }
   ]
 }
