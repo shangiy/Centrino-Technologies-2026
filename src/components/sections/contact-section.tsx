@@ -10,6 +10,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
 import Link from 'next/link';
+import Image from "next/image";
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -75,51 +76,53 @@ export function ContactSection() {
         </div>
       </div>
       
-      <div id="contact-form" className="container py-24 sm:py-32">
-        <div className="grid gap-12 md:grid-cols-2">
-          <div className="space-y-4 md:pl-12">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-              Let's Build Something
-              <br />
-              <span className="text-accent">Extraordinary</span> Together.
+      <div id="contact-form" className="container py-24 sm:py-32 relative">
+        <div className="grid gap-12 md:grid-cols-2 items-center">
+          <div className="space-y-6">
+            <h2 className="font-headline text-4xl font-bold tracking-tight">
+              Building the Future of Finance, Together
             </h2>
             <p className="text-muted-foreground">
-              Have a project in mind or just want to say hello? Drop us a line. We're
-              excited to hear from you and explore how we can turn your ideas into
-              reality.
+              At Centrino Technologies, we don’t just build software, we build lasting partnerships. Our commitment to quality, innovation, and your success is at the heart of everything we do.
             </p>
-            <div className="text-sm text-muted-foreground">
-              <p>Email: contact@centrino.tech</p>
-              <p>Phone: +1 (555) 123-4567</p>
+            <p className="text-muted-foreground">
+              When you partner with Centrino Technologies, you’re gaining a dedicated team committed to your long-term success.
+            </p>
+            <div>
+              <h3 className="font-semibold text-lg mb-2">What sets us apart?</h3>
+              <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                <li>A Passion for Excellence</li>
+                <li>Client-Focused Approach</li>
+                <li>Future-Proof Technology</li>
+              </ul>
             </div>
+            <Button
+              asChild
+              size="lg"
+              className="rounded-full px-8 py-6 text-lg"
+              style={{ backgroundColor: '#982461', color: 'white' }}
+            >
+              <Link href="#">Start A Project</Link>
+            </Button>
           </div>
-          <form ref={formRef} action={formAction} className="space-y-4">
-            <div className="space-y-2">
-              <Label htmlFor="name">Name</Label>
-              <Input id="name" name="name" placeholder="Your Name" required />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="email">Email</Label>
-              <Input
-                id="email"
-                name="email"
-                type="email"
-                placeholder="your@email.com"
-                required
-              />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="message">Message</Label>
-              <Textarea
-                id="message"
-                name="message"
-                placeholder="Tell us about your project..."
-                required
-                className="min-h-[150px]"
-              />
-            </div>
-            <SubmitButton />
-          </form>
+          <div>
+            <Image 
+              src="/team_meeting.png"
+              alt="Team discussing project"
+              width={600}
+              height={400}
+              className="rounded-lg shadow-lg"
+            />
+          </div>
+        </div>
+        <div className="absolute bottom-0 right-0 w-48 h-24">
+            <svg viewBox="0 0 200 100" className="w-full h-full">
+              <path d="M0 100 Q 50 100, 50 50 Q 50 0, 100 0" stroke="#982461" strokeWidth="2" fill="none"/>
+              <path d="M100 0 Q 150 0, 150 50" stroke="#982461" strokeWidth="2" fill="none"/>
+              <circle cx="150" cy="50" r="5" fill="#982461" />
+              <path d="M150 50 L 200 50" stroke="#982461" strokeWidth="2" fill="none"/>
+              <circle cx="200" cy="50" r="5" fill="#982461" />
+            </svg>
         </div>
       </div>
     </section>
