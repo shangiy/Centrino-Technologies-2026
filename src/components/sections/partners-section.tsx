@@ -1,46 +1,78 @@
-
+'use client';
+import React from 'react';
 import Image from 'next/image';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
 
 const partners = [
-  { name: 'Applied Principles', logo: '/APC-logo.png' },
-  { name: 'Safaricom', logo: '/Safaricom-logo.png' },
-  { name: 'Pycs', logo: '/PYCS-logo.png' },
-  { name: 'Comztech', logo: '/comztech-logo.png' },
+  { src: '/eset-P.png', alt: 'Eset Logo' },
+  { src: '/zoho.png', alt: 'Zoho Logo' },
+  { src: '/zamupay-P.png', alt: 'Zamupay Logo' },
+  { src: '/applied P consulting.png', alt: 'Applied Principles Consulting Logo' },
+  { src: '/safaricom-P.png', alt: 'Safaricom Logo' },
+  { src: '/pycs-P.png', alt: 'Pycs Logo' },
+  { src: '/comztech-P.png', alt: 'Comztech Logo' },
+  { src: '/presta.png', alt: 'Presta Logo' },
+  { src: '/serianu.png', alt: 'Serianu Logo' },
 ];
 
 export function PartnersSection() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnMouseEnter: true })
+  );
+
   return (
-    <section id="partners" className="py-24 sm:py-32 bg-muted/30">
-      <div className="container text-center">
-        <div className="flex items-center justify-center gap-2">
-          <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
-          <h2
-            className="text-sm font-bold uppercase tracking-widest"
-            style={{ color: '#962562' }}
-          >
-            Our Partners
-          </h2>
-          <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
+    <section
+      className="relative py-20 bg-cover bg-center text-white"
+      style={{
+        backgroundImage: "url('/partners-bg.png')",
+      }}
+    >
+      <div className="absolute inset-0 bg-gray-900/80"></div>
+      <div className="container relative z-10 text-center">
+        <div className="flex items-center justify-center gap-2 mb-4">
+          <div className="w-3 h-3 bg-primary"></div>
+          <p className="font-semibold tracking-wider text-sm text-primary">
+            OUR PARTNERS
+          </p>
         </div>
-        <h3 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl mt-2">
+        <h2 className="text-3xl md:text-4xl font-bold font-headline mb-12">
           Meet our Partners
-        </h3>
-        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
-          {partners.map((partner) => (
-            <div
-              key={partner.name}
-              className="flex justify-center items-center p-4 bg-white rounded-lg shadow-md h-32"
-            >
-              <Image
-                src={partner.logo}
-                alt={partner.name}
-                width={150}
-                height={60}
-                className="object-contain"
-              />
-            </div>
-          ))}
-        </div>
+        </h2>
+
+        <Carousel
+          opts={{
+            align: 'start',
+            loop: true,
+          }}
+          plugins={[plugin.current]}
+          className="w-full max-w-5xl mx-auto"
+        >
+          <CarouselContent className="-ml-8">
+            {partners.map((partner, index) => (
+              <CarouselItem
+                key={index}
+                className="pl-8 basis-1/2 sm:basis-1/3 md:basis-1/4 lg:basis-1/5"
+              >
+                <div className="p-1">
+                  <div className="flex items-center justify-center h-24 p-4 bg-white rounded-lg shadow-md">
+                    <Image
+                      src={partner.src}
+                      alt={partner.alt}
+                      width={150}
+                      height={50}
+                      className="object-contain"
+                    />
+                  </div>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
       </div>
     </section>
   );
