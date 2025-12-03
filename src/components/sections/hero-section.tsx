@@ -1,9 +1,12 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { SplineScene } from '../spline-scene';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function HeroSection() {
+  const robotImage = PlaceHolderImages.find((img) => img.id === '2');
+
   return (
     <section
       id="home"
@@ -31,8 +34,8 @@ export function HeroSection() {
             Web Experiences
           </h1>
           <p className="max-w-lg text-muted-foreground">
-            We combine the power of React, Tailwind CSS, and Spline to bring your
-            digital visions to life. From interactive 3D models to seamless user
+            We combine the power of React, Tailwind CSS, and modern tools to bring your
+            digital visions to life. From interactive experiences to seamless user
             interfaces, we create web applications that are not just functional,
             but unforgettable.
           </p>
@@ -43,7 +46,16 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-96">
-          <SplineScene />
+          {robotImage && (
+            <Image
+              src={robotImage.imageUrl}
+              alt={robotImage.description}
+              fill
+              className="object-contain"
+              data-ai-hint={robotImage.imageHint}
+              priority
+            />
+          )}
           <div className="absolute bottom-4 right-4">
             <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
               <Link href="#services">
