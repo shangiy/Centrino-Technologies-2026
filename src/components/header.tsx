@@ -148,7 +148,7 @@ export function Header() {
             height={160}
           />
         </Link>
-        <nav className="hidden flex-1 items-center justify-center space-x-6 text-base font-medium md:flex">
+        <nav className="hidden flex-1 items-center justify-center space-x-6 text-lg font-medium md:flex">
           {navLinks.map(({ href, label }) =>
             href ? (
               <NavLink key={label} href={href} label={label} />
