@@ -103,7 +103,7 @@ export function ServicesSection() {
                     </CardContent>
                     <CardFooter className="p-6 pt-0">
                       <Button
-                        className="w-full"
+                        className="w-full rounded-full"
                         style={{ backgroundColor: '#982461' }}
                       >
                         Learn More
