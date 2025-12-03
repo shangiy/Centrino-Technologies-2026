@@ -1,57 +1,66 @@
-"use client";
-
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import dynamic from 'next/dynamic';
-
-const SplineScene = dynamic(
-  () => import('@/components/spline-scene').then((mod) => mod.SplineScene),
-  {
-    ssr: false,
-  }
-);
-
+import Image from 'next/image';
 
 export function HeroSection() {
   return (
-    <section id="home" className="container relative overflow-hidden pt-24 pb-20">
-      
-      <div className="absolute top-1/2 left-1/2 -z-10 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/20 blur-[150px]" />
-      <div className="grid min-h-[calc(100vh-4rem)] items-center gap-8 md:grid-cols-2">
-        <div className="flex flex-col items-center gap-6 md:items-start md:pl-12">
-          <h1 className="text-center font-headline text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl md:text-left">
-            Smarter Tech Solutions
-            <br />
-            <span className="text-primary">for Financial Institutions.</span>
-          </h1>
-          <p className="max-w-prose text-center text-lg text-muted-foreground md:text-left">
-            We empower financial institutions with innovative software
-            solutions to simplify complex needs, enhance customer experiences,
-            and drive growth.
-          </p>
-          <div className="flex flex-col gap-4 sm:flex-row">
-            <Button size="lg" variant="outline" asChild className="rounded-full">
-              <Link href="#contact">
-                Explore more <ArrowRight className="ml-2" />
-              </Link>
-            </Button>
-          </div>
-        </div>
-        <div className="relative h-[400px] w-full md:h-full">
-          <SplineScene />
-          <div className="absolute bottom-4 right-4">
+    <section
+      id="home"
+      className="relative w-full pt-12 pb-0 bg-cover bg-center"
+      style={{ backgroundImage: "url('/hero-bg-pattern.png')" }}
+    >
+      <div className="container mx-auto">
+        <div className="grid md:grid-cols-2 items-center gap-8 min-h-[calc(80vh)]">
+          <div className="flex flex-col gap-6 items-start">
+            <div className="flex items-center gap-2">
+              <div
+                className="w-3 h-3"
+                style={{ backgroundColor: '#982461' }}
+              />
+              <p className="font-semibold tracking-wider text-sm text-muted-foreground">
+                START WORK WITH US
+              </p>
+            </div>
+            <h1 className="font-bold text-4xl lg:text-5xl tracking-tight text-foreground">
+              Your Trusted Financial
+              <br />
+              Technology Partner
+            </h1>
+            <p className="max-w-lg text-muted-foreground text-base leading-relaxed">
+              Emphasize the long-term value Centrino provides with ongoing
+              support, partnership, and a commitment to your success. From core
+              banking systems to mobile applications, we deliver innovative and
+              reliable services to drive your business forward.
+            </p>
             <Button
               size="lg"
               asChild
               className="rounded-full"
               style={{ backgroundColor: '#982461' }}
             >
-              <Link href="#services">
-                Our services <ArrowRight className="ml-2" />
-              </Link>
+              <Link href="#contact">Let's Get Started</Link>
             </Button>
           </div>
+          <div className="relative h-full w-full hidden md:block">
+            <Image
+              src="/hero-person.png"
+              alt="Financial technology partner"
+              width={600}
+              height={800}
+              className="object-contain object-bottom h-full w-auto mx-auto"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        className="text-white py-4 mt-8"
+        style={{ backgroundColor: '#982461' }}
+      >
+        <div className="container mx-auto flex flex-col md:flex-row justify-center items-center gap-8 text-center">
+          <p className="font-medium">Fast 24/7 Customer Service</p>
+          <div className="hidden md:block h-6 w-px bg-white/50" />
+          <p className="font-medium">Save time & valuable money</p>
         </div>
       </div>
     </section>
