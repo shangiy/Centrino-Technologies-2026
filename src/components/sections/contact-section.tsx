@@ -76,7 +76,7 @@ export function ContactSection() {
         </div>
       </div>
       
-      <div id="contact-form" className="container py-24 sm:py-32 relative">
+      <div id="contact-form" className="container py-24 sm:py-32 relative px-4">
         <div className="grid gap-12 md:grid-cols-2 items-center">
           <div className="space-y-6">
             <h2 className="font-headline text-4xl font-bold tracking-tight">
