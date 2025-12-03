@@ -42,8 +42,8 @@ export function PartnerWithUsSection() {
           <Image
             src="/partner_Us.png"
             alt="Partner with us"
-            width="550"
-            height="550"
+            width="450"
+            height="450"
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover sm:w-full"
           />
         </div>
