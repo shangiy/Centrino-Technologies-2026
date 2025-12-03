@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
+import { SplineScene } from '../spline-scene';
 
 export function HeroSection() {
   return (
@@ -43,12 +43,7 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-96">
-          <Image
-            src="/hero-bg-pattern.png"
-            alt="Abstract background"
-            fill
-            className="object-cover rounded-lg"
-          />
+          <SplineScene />
           <div className="absolute bottom-4 right-4">
             <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
               <Link href="#services">
