@@ -27,9 +27,9 @@ export function PartnersSection() {
 
   return (
     <section
-      className="relative py-20 bg-cover bg-center text-white"
+      className="relative py-20 bg-cover bg-center bg-fixed text-white"
       style={{
-        backgroundImage: "url('/partners-bg.png')",
+        backgroundImage: "url('/parallax-bg.png')",
       }}
     >
       <div className="absolute inset-0 bg-gray-900/80"></div>
