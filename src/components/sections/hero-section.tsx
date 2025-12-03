@@ -15,6 +15,12 @@ export function HeroSection() {
       />
       <div className="container grid items-center gap-12 md:grid-cols-2">
         <div className="space-y-6 md:pl-12">
+          <div className="flex items-center gap-2">
+            <div className="w-3 h-3" style={{ backgroundColor: '#982461' }} />
+            <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
+              WELCOME TO CENTRINO TECHNOLOGIES
+            </p>
+          </div>
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
             Crafting Immersive &amp;
             <br />
