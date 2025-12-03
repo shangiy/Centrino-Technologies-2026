@@ -14,7 +14,7 @@ export function HeroSection() {
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
       <div className="container grid items-center gap-12 md:grid-cols-2">
-        <div className="space-y-6">
+        <div className="space-y-6 md:pl-12">
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
             Crafting Immersive &amp;
             <br />
