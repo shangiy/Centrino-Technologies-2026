@@ -39,7 +39,7 @@ export function HeroSection() {
         <div className="relative h-96">
           <SplineScene />
           <div className="absolute bottom-4 right-4">
-            <Button asChild size="lg">
+            <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
               <Link href="#services">
                 Explore Here <ArrowRight />
               </Link>
