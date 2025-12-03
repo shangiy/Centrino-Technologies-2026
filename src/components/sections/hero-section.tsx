@@ -1,66 +1,48 @@
 import { Button } from '@/components/ui/button';
+import { SplineScene } from '@/components/spline-scene';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
 
 export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative w-full pt-12 pb-0 bg-cover bg-center"
-      style={{ backgroundImage: "url('/hero-bg-pattern.png')" }}
+      className="relative w-full overflow-hidden bg-background py-24 sm:py-32"
     >
-      <div className="container mx-auto">
-        <div className="grid md:grid-cols-2 items-center gap-8 min-h-[calc(80vh)]">
-          <div className="flex flex-col gap-6 items-start">
-            <div className="flex items-center gap-2">
-              <div
-                className="w-3 h-3"
-                style={{ backgroundColor: '#982461' }}
-              />
-              <p className="font-semibold tracking-wider text-sm text-muted-foreground">
-                START WORK WITH US
-              </p>
-            </div>
-            <h1 className="font-bold text-4xl lg:text-5xl tracking-tight text-foreground">
-              Your Trusted Financial
-              <br />
-              Technology Partner
-            </h1>
-            <p className="max-w-lg text-muted-foreground text-base leading-relaxed">
-              Emphasize the long-term value Centrino provides with ongoing
-              support, partnership, and a commitment to your success. From core
-              banking systems to mobile applications, we deliver innovative and
-              reliable services to drive your business forward.
-            </p>
-            <Button
-              size="lg"
-              asChild
-              className="rounded-full"
-              style={{ backgroundColor: '#982461' }}
-            >
-              <Link href="#contact">Let's Get Started</Link>
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
+      />
+      <div className="container grid items-center gap-12 md:grid-cols-2">
+        <div className="space-y-6">
+          <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
+            Crafting Immersive &amp;
+            <br />
+            <span className="animate-gradient-text">
+              Visually Captivating
+            </span>
+            <br />
+            Web Experiences
+          </h1>
+          <p className="max-w-lg text-muted-foreground">
+            We combine the power of React, Tailwind CSS, and Spline to bring your
+            digital visions to life. From interactive 3D models to seamless user
+            interfaces, we create web applications that are not just functional,
+            but unforgettable.
+          </p>
+          <div className="flex flex-wrap gap-4">
+            <Button asChild size="lg">
+              <Link href="#services">
+                Explore Our Services <ArrowRight />
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href="#contact">Get In Touch</Link>
             </Button>
           </div>
-          <div className="relative h-full w-full hidden md:block">
-            <Image
-              src="/hero-person.png"
-              alt="Financial technology partner"
-              width={600}
-              height={800}
-              className="object-contain object-bottom h-full w-auto mx-auto"
-            />
-          </div>
         </div>
-      </div>
-      <div
-        className="text-white py-4 mt-8"
-        style={{ backgroundColor: '#982461' }}
-      >
-        <div className="container mx-auto flex flex-col md:flex-row justify-center items-center gap-8 text-center">
-          <p className="font-medium">Fast 24/7 Customer Service</p>
-          <div className="hidden md:block h-6 w-px bg-white/50" />
-          <p className="font-medium">Save time & valuable money</p>
+        <div className="relative h-96">
+          <SplineScene />
         </div>
       </div>
     </section>
