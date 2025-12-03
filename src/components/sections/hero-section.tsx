@@ -31,11 +31,6 @@ export function HeroSection() {
             but unforgettable.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button asChild size="lg">
-              <Link href="#services">
-                Explore Our Services <ArrowRight />
-              </Link>
-            </Button>
             <Button asChild size="lg" variant="outline">
               <Link href="#contact">Get In Touch</Link>
             </Button>
@@ -43,6 +38,13 @@ export function HeroSection() {
         </div>
         <div className="relative h-96">
           <SplineScene />
+          <div className="absolute bottom-4 right-4">
+            <Button asChild size="lg">
+              <Link href="#services">
+                Explore Here <ArrowRight />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
     </section>
