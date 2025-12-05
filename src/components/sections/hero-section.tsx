@@ -1,11 +1,9 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { SplineScene } from '@/components/spline-scene';
 
 export function HeroSection() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === '2');
 
   return (
     <section
@@ -46,15 +44,7 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-96">
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              fill
-              className="object-contain"
-              data-ai-hint={heroImage.imageHint}
-            />
-          )}
+            <SplineScene />
           <div className="absolute bottom-4 right-4">
             <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
               <Link href="#services">
