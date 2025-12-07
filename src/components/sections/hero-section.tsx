@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Globe } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -16,7 +16,7 @@ export function HeroSection() {
       <div className="container grid items-center gap-12 md:grid-cols-2">
         <div className="space-y-6">
           <div className="flex items-center gap-2">
-            <div className="w-3 h-3" style={{ backgroundColor: '#982461' }} />
+            <Globe className="h-5 w-5 animate-spin-slow text-primary" />
             <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
               WELCOME TO CENTRINO TECHNOLOGIES
             </p>
