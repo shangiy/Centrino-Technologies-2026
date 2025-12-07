@@ -21,7 +21,7 @@ export function HeroSection() {
               WELCOME TO CENTRINO TECHNOLOGIES
             </p>
           </div>
-          <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
+          <h1 className="font-headline text-5xl font-bold tracking-tight sm:text-6xl">
             Smarter Tech Solutions for
             <br />
             <span className="animate-gradient-text">
