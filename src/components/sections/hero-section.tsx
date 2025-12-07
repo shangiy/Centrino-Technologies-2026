@@ -29,10 +29,7 @@ export function HeroSection() {
             </span>
           </h1>
           <p className="max-w-lg text-muted-foreground">
-            We combine the power of React, Tailwind CSS, and modern tools to bring your
-            digital visions to life. From interactive experiences to seamless user
-            interfaces, we create web applications that are not just functional,
-            but unforgettable.
+            We specialize in developing smart technology for the financial sector. Our solutions are crafted to enhance operational efficiency, ensure robust security, and provide seamless digital experiences for your customers, driving your institution forward.
           </p>
           <div className="flex flex-wrap gap-4">
             <Button asChild size="lg" variant="outline">
