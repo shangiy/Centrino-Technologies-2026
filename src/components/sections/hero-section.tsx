@@ -16,16 +16,6 @@ export function HeroSection() {
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
       <div className="container grid items-center gap-12 md:grid-cols-2">
-        <div className="relative h-96 flex items-center justify-center">
-            <SplineScene />
-          <div className="absolute bottom-4 right-4">
-            <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
-              <Link href="#services">
-                Explore Here <ArrowRight />
-              </Link>
-            </Button>
-          </div>
-        </div>
         <div className="space-y-6">
           <div className="flex items-center gap-2">
             <div className="w-3 h-3" style={{ backgroundColor: '#982461' }} />
@@ -51,6 +41,16 @@ export function HeroSection() {
           <div className="flex flex-wrap gap-4">
             <Button asChild size="lg" variant="outline">
               <Link href="#contact">Get In Touch</Link>
+            </Button>
+          </div>
+        </div>
+        <div className="relative h-96 flex items-center justify-center">
+            <SplineScene />
+          <div className="absolute bottom-4 right-4">
+            <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
+              <Link href="#services">
+                Explore Here <ArrowRight />
+              </Link>
             </Button>
           </div>
         </div>
