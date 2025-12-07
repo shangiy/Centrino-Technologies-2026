@@ -1,11 +1,9 @@
-
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
 export function HeroSection() {
-
   return (
     <section
       id="home"
@@ -43,16 +41,20 @@ export function HeroSection() {
           </div>
         </div>
         <div className="relative h-[500px] flex items-center justify-center">
-            <Image 
-              src="https://picsum.photos/seed/globe/600/600" 
-              alt="Digital globe" 
-              width={500} 
-              height={500} 
-              className="rounded-full object-cover"
-              data-ai-hint="digital globe"
-            />
+          <Image
+            src="https://picsum.photos/seed/globe/600/600"
+            alt="Digital globe"
+            width={500}
+            height={500}
+            className="rounded-full object-cover animate-spin-slow"
+            data-ai-hint="digital globe"
+          />
           <div className="absolute bottom-4 right-4">
-            <Button asChild size="lg" className="bg-[#982461] hover:bg-[#982461]/90">
+            <Button
+              asChild
+              size="lg"
+              className="bg-[#982461] hover:bg-[#982461]/90"
+            >
               <Link href="#services">
                 Explore Here <ArrowRight />
               </Link>
