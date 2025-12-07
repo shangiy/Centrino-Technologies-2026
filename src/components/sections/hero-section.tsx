@@ -24,13 +24,11 @@ export function HeroSection() {
             </p>
           </div>
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-            Crafting Immersive &amp;
+            Smarter Tech Solutions for
             <br />
             <span className="animate-gradient-text">
-              Visually Captivating
+              Financial Institutions
             </span>
-            <br />
-            Web Experiences
           </h1>
           <p className="max-w-lg text-muted-foreground">
             We combine the power of React, Tailwind CSS, and modern tools to bring your
