@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Globe } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
+import { SplineScene } from '../spline-scene';
 
 export function HeroSection() {
   return (
@@ -40,15 +40,8 @@ export function HeroSection() {
             </Button>
           </div>
         </div>
-        <div className="relative h-[500px] flex items-center justify-center">
-          <Image
-            src="https://picsum.photos/seed/globe/600/600"
-            alt="Digital globe"
-            width={500}
-            height={500}
-            className="rounded-full object-cover animate-spin-slow"
-            data-ai-hint="digital globe"
-          />
+        <div className="relative h-[500px] w-full flex items-center justify-center">
+          <SplineScene />
           <div className="absolute bottom-4 right-4">
             <Button
               asChild
