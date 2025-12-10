@@ -18,8 +18,8 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { label: 'Services' },
+  { href: '/our-values', label: 'Our Values' },
   { href: '/career', label: 'Career' },
-  { label: 'Our Values' },
 ];
 
 const servicesLinks = [
@@ -36,13 +36,6 @@ const servicesLinks = [
   'ICT Consultancy',
   'Training',
 ];
-
-const ourValuesLinks = [
-    { href: '/about#mission', label: 'Mission' },
-    { href: '/about#vision', label: 'Vision' },
-    { href: '/about#core-values', label: 'Core Values' },
-];
-
 
 function NavLink({
   href,
@@ -86,14 +79,14 @@ function ServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
       >
         <div className="grid grid-cols-2 gap-x-8 gap-y-2">
           {servicesLinks.map((service) => (
-            <DropdownMenuItem
+             <DropdownMenuItem
               key={service}
               asChild
               className="focus:bg-transparent"
               onClick={onLinkClick}
             >
               <Link
-                href="#"
+                href={`/services/${service.toLowerCase().replace(/\s+/g, '-')}`}
                 className="text-sm text-black hover:text-[#982461] focus:bg-transparent focus:text-[#982461]"
               >
                 {service}
@@ -106,33 +99,6 @@ function ServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
   );
 }
 
-function OurValuesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
-    const [ourValuesMenuOpen, setOurValuesMenuOpen] = useState(false);
-
-    return (
-        <DropdownMenu open={ourValuesMenuOpen} onOpenChange={setOurValuesMenuOpen}>
-            <DropdownMenuTrigger
-                onMouseEnter={() => setOurValuesMenuOpen(true)}
-                onMouseLeave={() => setOurValuesMenuOpen(false)}
-                className="flex items-center text-foreground transition-colors hover:text-[#982461] focus:outline-none"
-            >
-                Our Values <ChevronDown className="ml-1 h-4 w-4" />
-            </DropdownMenuTrigger>
-            <DropdownMenuContent
-                onMouseEnter={() => setOurValuesMenuOpen(true)}
-                onMouseLeave={() => setOurValuesMenuOpen(false)}
-            >
-                {ourValuesLinks.map(({ href, label }) => (
-                    <DropdownMenuItem key={label} asChild onClick={onLinkClick}>
-                        <Link href={href} className="text-sm text-foreground hover:text-[#982461]">
-                            {label}
-                        </Link>
-                    </DropdownMenuItem>
-                ))}
-            </DropdownMenuContent>
-        </DropdownMenu>
-    );
-}
 
 function MobileServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
   return (
@@ -153,7 +119,7 @@ function MobileServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
               onClick={onLinkClick}
             >
               <Link
-                href="#"
+                href={`/services/${service.toLowerCase().replace(/\s+/g, '-')}`}
                 className="text-sm text-black hover:text-[#982461] focus:bg-transparent focus:text-[#982461]"
               >
                 {service}
@@ -164,25 +130,6 @@ function MobileServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
       </DropdownMenuContent>
     </DropdownMenu>
   );
-}
-
-function MobileOurValuesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
-    return (
-        <DropdownMenu>
-            <DropdownMenuTrigger className="flex w-full items-center rounded-lg px-3 py-2 text-xl font-medium transition-colors hover:bg-muted focus:outline-none">
-                Our Values <ChevronDown className="ml-1 h-4 w-4" />
-            </DropdownMenuTrigger>
-            <DropdownMenuContent>
-                {ourValuesLinks.map(({ href, label }) => (
-                    <DropdownMenuItem key={label} asChild onClick={onLinkClick}>
-                        <Link href={href}>
-                            {label}
-                        </Link>
-                    </DropdownMenuItem>
-                ))}
-            </DropdownMenuContent>
-        </DropdownMenu>
-    );
 }
 
 export function Header() {
@@ -203,8 +150,6 @@ export function Header() {
           {navLinks.map(({ href, label }) =>
             label === 'Services' ? (
               <ServicesDropdown key={label} />
-            ) : label === 'Our Values' ? (
-              <OurValuesDropdown key={label} />
             ) : href ? (
                <NavLink key={label} href={href} label={label} />
             ) : null
@@ -225,11 +170,6 @@ export function Header() {
                     <MobileServicesDropdown
                       key={label}
                       onLinkClick={() => setMobileMenuOpen(false)}
-                    />
-                  ) : label === 'Our Values' ? (
-                    <MobileOurValuesDropdown
-                        key={label}
-                        onLinkClick={() => setMobileMenuOpen(false)}
                     />
                   ) : href ? (
                     <Link
