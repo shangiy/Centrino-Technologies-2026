@@ -50,7 +50,7 @@ export function ServicesSection() {
             </h2>
             <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
           </div>
-        <p className="mx-auto mt-4 max-w-3xl text-muted-foreground">
+        <p className="mx-auto mt-4 max-w-3xl text-muted-foreground text-lg">
           We help financial institutions navigate the digital landscape with
           innovative solutions that enhance member experiences, streamline
           operations, and drive sustainable growth.
