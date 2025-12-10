@@ -17,7 +17,7 @@ import { Star } from 'lucide-react';
 const testimonials = [
   {
     name: 'John Doe',
-    title: 'CEO, FinCorp',
+    title: 'CEO, PCEA SACCO',
     avatar: 'https://i.pravatar.cc/150?img=1',
     testimonial:
       'Centrino\'s core banking solution revolutionized our operations. It\'s robust, secure, and incredibly scalable. Their team provided exceptional support throughout the implementation process.',
