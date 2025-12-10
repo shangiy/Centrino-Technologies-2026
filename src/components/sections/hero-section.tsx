@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Globe } from 'lucide-react';
 import Link from 'next/link';
@@ -14,7 +15,7 @@ export function HeroSection() {
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
       <div className="grid items-center gap-12 md:grid-cols-2">
-        <div className="container">
+        <div className="container pl-8">
           <div className="space-y-6">
             <div className="mb-4 flex items-center gap-2">
               <Globe className="h-5 w-5 animate-spin-slow text-primary" />
