@@ -137,7 +137,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur-sm">
-      <div className="container flex h-20 items-center">
+      <div className="container flex h-24 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Image
             src="/logo.png"
@@ -146,7 +146,7 @@ export function Header() {
             height={160}
           />
         </Link>
-        <nav className="hidden flex-1 items-center justify-center space-x-6 text-xl font-medium md:flex">
+        <nav className="hidden flex-1 items-center justify-center space-x-8 text-2xl font-medium md:flex">
           {navLinks.map(({ href, label }) =>
             label === 'Services' ? (
               <ServicesDropdown key={label} />
