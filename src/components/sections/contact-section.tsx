@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useActionState } from "react";
@@ -48,7 +49,7 @@ export function ContactSection() {
   return (
     <section id="contact" className="scroll-mt-20 relative w-full">
       <div
-        className="relative bg-cover bg-center text-white py-20 px-4 sm:px-6 lg:px-8"
+        className="relative bg-cover bg-center bg-fixed text-white py-20 px-4 sm:px-6 lg:px-8"
         style={{ backgroundImage: "url('/Sacco_Conference.png')" }}
       >
         <div className="absolute inset-0 bg-black/60" />
@@ -78,7 +79,7 @@ export function ContactSection() {
       
       <div id="contact-form" className="container py-24 sm:py-32 relative px-4 md:px-8">
         <div className="grid gap-12 md:grid-cols-2 items-center">
-          <div className="space-y-6">
+          <div className="space-y-6 md:pl-12">
             <h2 className="font-headline text-4xl font-bold tracking-tight">
               Building the Future of Finance, Together
             </h2>
