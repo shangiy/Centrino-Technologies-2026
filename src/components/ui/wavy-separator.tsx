@@ -10,8 +10,7 @@ export function WavySeparator() {
           fill="transparent"
           stroke="#962562"
           strokeWidth="4"
-          // Adjusted path to end smoothly at the right edge (x=1440)
-          d="M0,160 C150,250 300,100 450,160 C600,220 750,100 900,140 C1050,180 1200,80 1440,160"
+          d="M0,160 C150,300 300,20 450,160 C600,300 750,20 900,140 C1050,260 1200,20 1440,160"
         ></path>
       </svg>
     </div>
