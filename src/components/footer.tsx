@@ -46,7 +46,7 @@ const socialLinks = [
 
 const usefulLinks = [
   { href: '/about', label: 'About Us' },
-  { href: '#mission', label: 'Our Mission' },
+  { href: '/about#mission', label: 'Our Mission' },
   { href: '#', label: 'Our Projects' },
   { href: '#contact', label: 'Contact Us' },
 ];
@@ -122,10 +122,7 @@ export function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
-                    className={cn(
-                      'text-sm text-primary-foreground/80 hover:text-primary-foreground hover:underline',
-                      (label === 'Our Mission') && 'animate-gradient-text !text-transparent'
-                    )}
+                    className="text-sm text-primary-foreground transition-colors hover:text-[#982461]"
                   >
                     {label}
                   </Link>
