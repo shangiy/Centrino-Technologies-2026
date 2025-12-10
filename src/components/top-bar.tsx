@@ -1,6 +1,19 @@
+"use client";
+
 import { Clock, Mail } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 export function TopBar() {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  if (!isClient) {
+    return null;
+  }
+
   return (
     <div className="bg-gray-100 text-gray-600">
       <div className="container mx-auto flex h-10 items-center justify-between px-4 text-xs md:text-sm">
