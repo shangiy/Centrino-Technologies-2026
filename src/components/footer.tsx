@@ -46,7 +46,7 @@ const socialLinks = [
 
 const usefulLinks = [
   { href: '/about', label: 'About Us' },
-  { href: '#', label: 'Our Mission' },
+  { href: '#mission', label: 'Our Mission' },
   { href: '#', label: 'Our Projects' },
   { href: '#contact', label: 'Contact Us' },
 ];

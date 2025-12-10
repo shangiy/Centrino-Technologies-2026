@@ -5,7 +5,7 @@ export function MissionSection() {
   const missionImage = PlaceHolderImages.find((img) => img.id === '16');
 
   return (
-    <section className="text-white relative">
+    <section id="mission" className="text-white relative scroll-mt-20">
       
       <div className="grid md:grid-cols-2">
         <div
