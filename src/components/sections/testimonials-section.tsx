@@ -25,7 +25,7 @@ const testimonials = [
   {
     name: 'Jane Smith',
     title: 'Manager, Sacco Unites',
-    avatar: 'https://i.pravatar.cc/150?img=2',
+    avatar: 'https://i.pravatar.cc/150?img=47',
     testimonial:
       'The mobile banking app developed by Centrino has been a game-changer for our members. It\'s user-friendly and has significantly increased our digital engagement. Highly recommended!',
   },
