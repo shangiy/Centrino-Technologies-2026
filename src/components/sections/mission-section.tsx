@@ -1,9 +1,6 @@
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 
 export function MissionSection() {
-  const missionImage = PlaceHolderImages.find((img) => img.id === '16');
-
   return (
     <section id="mission" className="text-white relative scroll-mt-20">
       
@@ -24,16 +21,13 @@ export function MissionSection() {
           </p>
         </div>
         <div className="relative">
-          {missionImage && (
-            <Image
-              src={missionImage.imageUrl}
-              alt={missionImage.description}
-              width={800}
-              height={600}
-              className="w-full h-full object-cover"
-              data-ai-hint={missionImage.imageHint}
-            />
-          )}
+          <Image
+            src="/mission.png"
+            alt="Our Mission"
+            width={800}
+            height={600}
+            className="w-full h-full object-cover"
+          />
         </div>
       </div>
     </section>
