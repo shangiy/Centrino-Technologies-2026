@@ -4,6 +4,8 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Globe } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export default function ServicePage({ params }: { params: { slug: string } }) {
   const service = services.find((s) => s.slug === params.slug);
@@ -17,25 +19,36 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   const renderFeatures = () => {
     if (service.slug === 'mobile-banking' && service.mobileBankingFeatures) {
       return (
-        <div className="grid md:grid-cols-3 gap-8 text-foreground">
-          {service.mobileBankingFeatures.map((feature, index) => (
-            <Card key={index} className="bg-card shadow-lg rounded-lg overflow-hidden flex flex-col"
-              style={{
-                backgroundColor: index === 1 ? '#982461' : '#4c0c30'
-              }}
-            >
-              <CardHeader>
-                <div className="relative h-40 w-full">
-                  <Image src={feature.imageUrl} alt={feature.title} layout="fill" objectFit="cover" />
-                </div>
-              </CardHeader>
-              <CardContent className="p-6 flex-grow">
-                <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                <p className="text-sm opacity-80">{feature.description}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+        <>
+          <div className="grid md:grid-cols-3 gap-8 text-foreground">
+            {service.mobileBankingFeatures.map((feature, index) => (
+              <Card key={index} className="bg-card shadow-lg rounded-lg overflow-hidden flex flex-col"
+                style={{
+                  backgroundColor: index === 1 ? '#982461' : '#4c0c30'
+                }}
+              >
+                <CardHeader>
+                  <div className="relative h-40 w-full">
+                    <Image src={feature.imageUrl} alt={feature.title} layout="fill" objectFit="cover" />
+                  </div>
+                </CardHeader>
+                <CardContent className="p-6 flex-grow">
+                  <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
+                  <p className="text-sm opacity-80">{feature.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+          <div className="text-center mt-12">
+            <h3 className="text-3xl font-bold mb-4">PesaPepe</h3>
+            <p className="text-muted-foreground max-w-3xl mx-auto mb-6">
+              PesaPepe is our premier mobile banking platform, available on USSD, Android, and iOS, providing a comprehensive and secure banking experience on the go. It empowers your members with instant access to their accounts, seamless transactions, and valuable financial tools, right at their fingertips.
+            </p>
+            <Button asChild size="lg" style={{ backgroundColor: '#982461' }}>
+                <Link href="#contact">Request a Demo</Link>
+            </Button>
+          </div>
+        </>
       );
     }
     
