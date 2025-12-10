@@ -13,9 +13,9 @@ export function HeroSection() {
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
-      <div className="container grid items-center gap-12 md:grid-cols-2">
-        <div className="space-y-6">
-          <div className="flex items-center gap-2">
+      <div className="grid items-center gap-12 md:grid-cols-2">
+        <div className="space-y-6 container">
+          <div className="mb-4 flex items-center gap-2">
             <Globe className="h-5 w-5 animate-spin-slow text-primary" />
             <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
               WELCOME TO CENTRINO TECHNOLOGIES
