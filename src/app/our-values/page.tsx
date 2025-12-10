@@ -1,5 +1,7 @@
+
 import { CoreValuesSection } from '@/components/sections/core-values-section';
 import { MissionSection } from '@/components/sections/mission-section';
+import { TestimonialsSection } from '@/components/sections/testimonials-section';
 import { VisionSection } from '@/components/sections/vision-section';
 
 export default function OurValuesPage() {
@@ -12,6 +14,7 @@ export default function OurValuesPage() {
         <VisionSection />
         <MissionSection />
         <CoreValuesSection />
+        <TestimonialsSection />
       </main>
     </div>
   );
