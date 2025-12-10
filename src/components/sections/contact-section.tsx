@@ -12,6 +12,7 @@ import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
 import Link from 'next/link';
 import Image from "next/image";
+import { TestimonialsSection } from "./testimonials-section";
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -76,6 +77,8 @@ export function ContactSection() {
           </div>
         </div>
       </div>
+
+      <TestimonialsSection />
       
       <div id="contact-form" className="container py-24 sm:py-32 relative px-4 md:px-8">
         <div className="grid gap-12 md:grid-cols-2 items-center">
