@@ -27,11 +27,6 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                   backgroundColor: index === 1 ? '#982461' : '#4c0c30'
                 }}
               >
-                <CardHeader>
-                  <div className="relative h-40 w-full">
-                    <Image src={feature.imageUrl} alt={feature.title} layout="fill" objectFit="cover" />
-                  </div>
-                </CardHeader>
                 <CardContent className="p-6 flex-grow">
                   <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
                   <p className="text-sm opacity-80">{feature.description}</p>
