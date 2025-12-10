@@ -5,7 +5,8 @@ export function CoreValuesSection() {
   const coreValuesImage = PlaceHolderImages.find((img) => img.id === '14');
   return (
     <section
-      className="py-16 sm:py-24 text-primary-foreground relative"
+      id="core-values"
+      className="py-16 sm:py-24 text-primary-foreground relative scroll-mt-20"
       style={{
         background:
           'linear-gradient(to right, #4c0c30, #6d1a4a), url("/your-bg-image.png")',
