@@ -18,6 +18,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { label: 'Services' },
+  { href: '/career', label: 'Career' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -49,7 +50,7 @@ function NavLink({
     <Link
       href={href}
       className={cn(
-        'text-black transition-colors hover:text-[#982461]',
+        'text-foreground transition-colors hover:text-[#982461]',
         className
       )}
     >
@@ -147,7 +148,7 @@ export function Header() {
         <nav className="hidden flex-1 items-center justify-center space-x-6 text-xl font-medium md:flex">
           {navLinks.map(({ href, label }) =>
             href ? (
-              <NavLink key={label} href={href} label={label} className="text-foreground" />
+              <NavLink key={label} href={href} label={label} />
             ) : (
               <ServicesDropdown key={label} />
             )
