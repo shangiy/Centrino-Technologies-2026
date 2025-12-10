@@ -80,15 +80,15 @@ export function ServicesSection() {
                   <Card className="flex flex-col h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
                     <CardHeader className="p-0">
                       {serviceImage && (
-                        <Image
-                          src={serviceImage.imageUrl}
-                          alt={serviceImage.description}
-                          width={600}
-                          height={400}
-                          className="w-full h-auto object-cover"
-                          data-ai-hint={serviceImage.imageHint}
-                        />
-
+                        <div className="relative w-full h-48">
+                          <Image
+                            src={serviceImage.imageUrl}
+                            alt={serviceImage.description}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={serviceImage.imageHint}
+                          />
+                        </div>
                       )}
                     </CardHeader>
                     <CardContent className="p-6 space-y-2 flex-grow">
@@ -99,7 +99,7 @@ export function ServicesSection() {
                         {service.shortDescription}
                       </CardDescription>
                     </CardContent>
-                    <CardFooter className="p-6 pt-0">
+                    <CardFooter className="p-6 pt-0 mt-auto">
                       <Button
                         className="rounded-full"
                         style={{ backgroundColor: '#982461' }}
