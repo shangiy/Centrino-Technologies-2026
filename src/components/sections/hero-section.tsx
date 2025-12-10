@@ -29,7 +29,7 @@ export function HeroSection() {
                 Financial Institutions
               </span>
             </h1>
-            <p className="max-w-lg text-muted-foreground">
+            <p className="max-w-lg text-lg text-muted-foreground">
               We specialize in developing smart technology for the financial sector. Our solutions are crafted to enhance operational efficiency, ensure robust security, and provide seamless digital experiences for your customers, driving your institution forward.
             </p>
             <div className="flex flex-wrap gap-4">
