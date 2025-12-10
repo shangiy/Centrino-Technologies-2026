@@ -108,8 +108,8 @@ export function ContactSection() {
           </div>
           <div>
             <Image 
-              src="/team_meeting.png"
-              alt="Team discussing project"
+              src="/Finance-Workforce.png"
+              alt="Finance workforce"
               width={600}
               height={400}
               className="rounded-lg shadow-lg"
