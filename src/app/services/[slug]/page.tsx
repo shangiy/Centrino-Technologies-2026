@@ -22,7 +22,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <>
           <div className="grid md:grid-cols-3 gap-8 text-foreground">
             {service.mobileBankingFeatures.map((feature, index) => (
-              <Card key={index} className="bg-card shadow-lg rounded-lg overflow-hidden flex flex-col"
+              <Card key={index} className="bg-card shadow-lg rounded-lg overflow-hidden flex flex-col transition-transform duration-300 hover:scale-105"
                 style={{
                   backgroundColor: index === 1 ? '#982461' : '#4c0c30'
                 }}
