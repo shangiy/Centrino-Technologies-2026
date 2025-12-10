@@ -25,6 +25,7 @@ import React from 'react';
 import { DotButton, useDotButton } from '@/components/ui/dot-button';
 import { cn } from '@/lib/utils';
 import { services } from '@/lib/data';
+import Link from 'next/link';
 
 export function ServicesSection() {
   const [api, setApi] = React.useState<CarouselApi>();
@@ -80,7 +81,7 @@ export function ServicesSection() {
                   <Card className="flex flex-col h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
                     <CardHeader className="p-0">
                       {serviceImage && (
-                        <div className="relative w-full h-48">
+                        <Link href={`/services/${service.slug}`} className="block relative w-full h-48">
                           <Image
                             src={serviceImage.imageUrl}
                             alt={serviceImage.description}
@@ -88,7 +89,7 @@ export function ServicesSection() {
                             className="object-cover"
                             data-ai-hint={serviceImage.imageHint}
                           />
-                        </div>
+                        </Link>
                       )}
                     </CardHeader>
                     <CardContent className="p-6 space-y-2 flex-grow">
@@ -101,10 +102,11 @@ export function ServicesSection() {
                     </CardContent>
                     <CardFooter className="p-6 pt-0 mt-auto">
                       <Button
+                        asChild
                         className="rounded-full"
                         style={{ backgroundColor: '#982461' }}
                       >
-                        Learn More
+                        <Link href={`/services/${service.slug}`}>Learn More</Link>
                       </Button>
                     </CardFooter>
                   </Card>
