@@ -96,7 +96,7 @@ export function ServicesSection() {
                       <CardTitle className="font-bold text-xl">
                         {service.title}
                       </CardTitle>
-                      <CardDescription className="text-sm text-muted-foreground whitespace-pre-wrap">
+                      <CardDescription className="text-base text-muted-foreground whitespace-pre-wrap">
                         {service.shortDescription}
                       </CardDescription>
                     </CardContent>
