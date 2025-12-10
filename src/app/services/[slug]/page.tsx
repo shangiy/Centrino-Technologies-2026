@@ -39,19 +39,25 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
               </Card>
             ))}
           </div>
-          <div className="text-center mt-12">
-            <h3 className="text-3xl font-bold mb-4">PesaPepe</h3>
-            <p className="text-muted-foreground max-w-3xl mx-auto mb-6">
-              PesaPepe is our premier mobile banking platform, available on USSD, Android, and iOS, providing a comprehensive and secure banking experience on the go. It empowers your members with instant access to their accounts, seamless transactions, and valuable financial tools, right at their fingertips.
-            </p>
-            <div className="mt-8">
-                <Image 
-                    src="/PesaPepe-features.png"
-                    alt="PesaPepe Features"
-                    width={800}
-                    height={600}
-                    className="mx-auto"
-                />
+          <div 
+            className="relative bg-cover bg-center bg-fixed py-20 my-12 rounded-lg"
+            style={{ backgroundImage: "url('/pepe-sms.png')" }}
+          >
+            <div className="absolute inset-0 bg-black/60 rounded-lg" />
+            <div className="relative text-center text-white">
+              <h3 className="text-3xl font-bold mb-4">PesaPepe</h3>
+              <p className="text-white/90 max-w-3xl mx-auto mb-6 px-4">
+                PesaPepe is our premier mobile banking platform, available on USSD, Android, and iOS, providing a comprehensive and secure banking experience on the go. It empowers your members with instant access to their accounts, seamless transactions, and valuable financial tools, right at their fingertips.
+              </p>
+              <div className="mt-8">
+                  <Image 
+                      src="/PesaPepe-features.png"
+                      alt="PesaPepe Features"
+                      width={800}
+                      height={600}
+                      className="mx-auto"
+                  />
+              </div>
             </div>
           </div>
         </>
