@@ -135,10 +135,7 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header
-      className="sticky top-0 z-50 w-full border-b bg-cover bg-center"
-      style={{ backgroundImage: "url('/header_Bg.png')" }}
-    >
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-lg">
       <div className="container flex h-20 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Image
@@ -151,7 +148,7 @@ export function Header() {
         <nav className="hidden flex-1 items-center justify-center space-x-6 text-xl font-medium md:flex">
           {navLinks.map(({ href, label }) =>
             href ? (
-              <NavLink key={label} href={href} label={label} />
+              <NavLink key={label} href={href} label={label} className="text-foreground" />
             ) : (
               <ServicesDropdown key={label} />
             )
