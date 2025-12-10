@@ -139,7 +139,7 @@ export const services: Service[] = [
     fullDescription: 'Our mobile banking solution, PesaPepe, offers a seamless and intuitive user experience. It enables customers to perform a wide range of banking activities on the go, from checking balances to transferring funds and paying bills.',
     features: ['Real-time Balance Inquiry', 'Fund Transfers', 'Bill Payments', 'Mini-Statement Requests', 'Biometric Authentication'],
     imageUrl: '18',
-    subTitle: 'Mobile Banking (PesaPepe)',
+    subTitle: 'Mobile Banking',
     subDescription: 'PesaPepe is our premier mobile banking platform, available on USSD, Android, and iOS, providing a comprehensive and secure banking experience on the go.',
     mobileBankingFeatures: [
       {
