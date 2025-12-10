@@ -44,9 +44,15 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             <p className="text-muted-foreground max-w-3xl mx-auto mb-6">
               PesaPepe is our premier mobile banking platform, available on USSD, Android, and iOS, providing a comprehensive and secure banking experience on the go. It empowers your members with instant access to their accounts, seamless transactions, and valuable financial tools, right at their fingertips.
             </p>
-            <Button asChild size="lg" style={{ backgroundColor: '#982461' }}>
-                <Link href="#contact">Request a Demo</Link>
-            </Button>
+            <div className="mt-8">
+                <Image 
+                    src="/PesaPepe-features.png"
+                    alt="PesaPepe Features"
+                    width={800}
+                    height={600}
+                    className="mx-auto"
+                />
+            </div>
           </div>
         </>
       );
