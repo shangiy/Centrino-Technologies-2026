@@ -66,7 +66,7 @@ function ServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
       <DropdownMenuTrigger
         onMouseEnter={() => setServicesMenuOpen(true)}
         onMouseLeave={() => setServicesMenuOpen(false)}
-        className="flex items-center text-black transition-colors hover:text-[#982461] focus:outline-none"
+        className="flex items-center text-foreground transition-colors hover:text-[#982461] focus:outline-none"
       >
         Services <ChevronDown className="ml-1 h-4 w-4" />
       </DropdownMenuTrigger>
