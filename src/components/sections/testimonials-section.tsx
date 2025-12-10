@@ -32,7 +32,7 @@ const testimonials = [
   {
     name: 'Peter Jones',
     title: 'Director, MicroLend',
-    avatar: 'https://i.pravatar.cc/150?img=3',
+    avatar: 'https://images.unsplash.com/photo-1537511446984-935f663eb1f4?q=80&w=150&auto=format&fit=crop',
     testimonial:
       'We expanded our reach significantly with Centrino\'s agency banking platform. It has allowed us to serve customers in remote areas that were previously inaccessible. A fantastic solution!',
   },
