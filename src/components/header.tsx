@@ -102,7 +102,7 @@ function ServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
 function MobileServicesDropdown({ onLinkClick }: { onLinkClick?: () => void }) {
   return (
     <DropdownMenu>
-      <DropdownMenuTrigger className="flex w-full items-center rounded-lg px-3 py-2 text-lg font-medium transition-colors hover:bg-muted focus:outline-none">
+      <DropdownMenuTrigger className="flex w-full items-center rounded-lg px-3 py-2 text-xl font-medium transition-colors hover:bg-muted focus:outline-none">
         Services <ChevronDown className="ml-1 h-4 w-4" />
       </DropdownMenuTrigger>
       <DropdownMenuContent
@@ -148,7 +148,7 @@ export function Header() {
             height={160}
           />
         </Link>
-        <nav className="hidden flex-1 items-center justify-center space-x-6 text-lg font-medium md:flex">
+        <nav className="hidden flex-1 items-center justify-center space-x-6 text-xl font-medium md:flex">
           {navLinks.map(({ href, label }) =>
             href ? (
               <NavLink key={label} href={href} label={label} />
@@ -172,7 +172,7 @@ export function Header() {
                     <Link
                       key={label}
                       href={href}
-                      className="rounded-lg px-3 py-2 text-lg font-medium transition-colors hover:bg-muted"
+                      className="rounded-lg px-3 py-2 text-xl font-medium transition-colors hover:bg-muted"
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {label}
