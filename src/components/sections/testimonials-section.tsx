@@ -18,7 +18,7 @@ const testimonials = [
   {
     name: 'John Doe',
     title: 'CEO, PCEA SACCO',
-    avatar: 'https://i.pravatar.cc/150?img=1',
+    avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150&auto=format&fit=crop',
     testimonial:
       'Centrino\'s core banking solution revolutionized our operations. It\'s robust, secure, and incredibly scalable. Their team provided exceptional support throughout the implementation process.',
   },
