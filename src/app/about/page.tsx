@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { StatsSection } from '@/components/sections/stats-section';
 import { PhilosophySection } from '@/components/sections/philosophy-section';
+import { TestimonialsSection } from '@/components/sections/testimonials-section';
 
 export default function AboutPage() {
   return (
@@ -45,6 +46,7 @@ export default function AboutPage() {
 
       <StatsSection />
       <PhilosophySection />
+      <TestimonialsSection />
     </div>
   );
 }
