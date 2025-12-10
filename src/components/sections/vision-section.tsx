@@ -1,23 +1,18 @@
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 
 export function VisionSection() {
-  const visionImage = PlaceHolderImages.find((img) => img.id === '15');
   return (
     <section id="vision" className="text-white relative scroll-mt-20">
       
       <div className="grid md:grid-cols-2">
         <div className="relative">
-          {visionImage && (
             <Image
-              src={visionImage.imageUrl}
-              alt={visionImage.description}
+              src="/vision.png"
+              alt="Our Vision"
               width={800}
               height={600}
               className="w-full h-full object-cover"
-              data-ai-hint={visionImage.imageHint}
             />
-          )}
         </div>
         <div
           className="flex flex-col justify-center p-12"
