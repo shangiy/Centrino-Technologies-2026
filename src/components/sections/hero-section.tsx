@@ -14,27 +14,29 @@ export function HeroSection() {
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
       <div className="grid items-center gap-12 md:grid-cols-2">
-        <div className="space-y-6 container">
-          <div className="mb-4 flex items-center gap-2">
-            <Globe className="h-5 w-5 animate-spin-slow text-primary" />
-            <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
-              WELCOME TO CENTRINO TECHNOLOGIES
+        <div className="container">
+          <div className="space-y-6">
+            <div className="mb-4 flex items-center gap-2">
+              <Globe className="h-5 w-5 animate-spin-slow text-primary" />
+              <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
+                WELCOME TO CENTRINO TECHNOLOGIES
+              </p>
+            </div>
+            <h1 className="font-headline text-5xl font-bold tracking-tight sm:text-6xl">
+              Smarter Tech Solutions for
+              <br />
+              <span className="animate-gradient-text">
+                Financial Institutions
+              </span>
+            </h1>
+            <p className="max-w-lg text-muted-foreground">
+              We specialize in developing smart technology for the financial sector. Our solutions are crafted to enhance operational efficiency, ensure robust security, and provide seamless digital experiences for your customers, driving your institution forward.
             </p>
-          </div>
-          <h1 className="font-headline text-5xl font-bold tracking-tight sm:text-6xl">
-            Smarter Tech Solutions for
-            <br />
-            <span className="animate-gradient-text">
-              Financial Institutions
-            </span>
-          </h1>
-          <p className="max-w-lg text-muted-foreground">
-            We specialize in developing smart technology for the financial sector. Our solutions are crafted to enhance operational efficiency, ensure robust security, and provide seamless digital experiences for your customers, driving your institution forward.
-          </p>
-          <div className="flex flex-wrap gap-4">
-            <Button asChild size="lg" variant="outline">
-              <Link href="#contact">Get In Touch</Link>
-            </Button>
+            <div className="flex flex-wrap gap-4">
+              <Button asChild size="lg" variant="outline">
+                <Link href="#contact">Get In Touch</Link>
+              </Button>
+            </div>
           </div>
         </div>
         <div className="relative h-[500px] w-full flex items-center justify-center">
