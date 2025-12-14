@@ -41,7 +41,7 @@ export function ServicesSection() {
       className="scroll-mt-20 relative pt-24"
     >
       
-      <div className='container pt-12 sm:pt-16 pb-12 sm:pb-16'>
+      <div className='container px-4 md:px-6 pt-12 sm:pt-16 pb-12 sm:pb-16'>
       <div className="mb-12 text-center">
           <div className="flex items-center justify-center gap-2">
             <div className="h-2 w-2" style={{ backgroundColor: '#962562' }} />
@@ -96,7 +96,7 @@ export function ServicesSection() {
                       <CardTitle className="font-bold text-xl">
                         {service.title}
                       </CardTitle>
-                      <CardDescription className="text-base text-muted-foreground whitespace-pre-wrap">
+                      <CardDescription className="text-xl text-muted-foreground whitespace-pre-wrap">
                         {service.shortDescription}
                       </CardDescription>
                     </CardContent>
