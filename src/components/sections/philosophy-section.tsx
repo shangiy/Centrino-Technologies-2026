@@ -47,7 +47,7 @@ export function PhilosophySection() {
           </div>
           <div className="relative">
             <Image
-              src="/philosophy.png"
+              src="/vision.png"
               alt="Our Philosophy"
               width={600}
               height={400}
