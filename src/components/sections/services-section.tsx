@@ -56,80 +56,82 @@ export function ServicesSection() {
           operations, and drive sustainable growth.
         </p>
       </div>
-      <Carousel
-        setApi={setApi}
-        plugins={[plugin.current]}
-        onMouseEnter={plugin.current.stop}
-        onMouseLeave={plugin.current.reset}
-        opts={{
-          align: 'start',
-          loop: true,
-        }}
-        className="w-full"
-      >
-        <CarouselContent>
-          {services.map((service) => {
-            const serviceImage = PlaceHolderImages.find(
-              (img) => img.id === (service.imageUrl || service.slug)
-            );
-            return (
-              <CarouselItem
-                key={service.title}
-                className="md:basis-1/2 lg:basis-1/3"
-              >
-                <div className="p-1 h-full">
-                  <Card className="flex flex-col h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
-                    <CardHeader className="p-0">
-                      {serviceImage && (
-                        <Link href={`/services/${service.slug}`} className="block relative w-full h-48">
-                          <Image
-                            src={serviceImage.imageUrl}
-                            alt={serviceImage.description}
-                            fill
-                            className="object-cover"
-                            data-ai-hint={serviceImage.imageHint}
-                          />
-                        </Link>
-                      )}
-                    </CardHeader>
-                    <CardContent className="p-6 space-y-2 flex-grow">
-                      <CardTitle className="font-bold text-xl">
-                        {service.title}
-                      </CardTitle>
-                      <CardDescription className="text-xl text-muted-foreground whitespace-pre-wrap">
-                        {service.shortDescription}
-                      </CardDescription>
-                    </CardContent>
-                    <CardFooter className="p-6 pt-0 mt-auto">
-                      <Button
-                        asChild
-                        className="rounded-full"
-                        style={{ backgroundColor: '#982461' }}
-                      >
-                        <Link href={`/services/${service.slug}`}>Learn More</Link>
-                      </Button>
-                    </CardFooter>
-                  </Card>
-                </div>
-              </CarouselItem>
-            );
-          })}
-        </CarouselContent>
-        <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 fill-black" />
-        <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 fill-black" />
+      <div className="relative max-w-6xl mx-auto">
+        <Carousel
+          setApi={setApi}
+          plugins={[plugin.current]}
+          onMouseEnter={plugin.current.stop}
+          onMouseLeave={plugin.current.reset}
+          opts={{
+            align: 'start',
+            loop: true,
+          }}
+          className="w-full"
+        >
+          <CarouselContent>
+            {services.map((service) => {
+              const serviceImage = PlaceHolderImages.find(
+                (img) => img.id === (service.imageUrl || service.slug)
+              );
+              return (
+                <CarouselItem
+                  key={service.title}
+                  className="md:basis-1/2 lg:basis-1/3"
+                >
+                  <div className="p-1 h-full">
+                    <Card className="flex flex-col h-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-all">
+                      <CardHeader className="p-0">
+                        {serviceImage && (
+                          <Link href={`/services/${service.slug}`} className="block relative w-full h-48">
+                            <Image
+                              src={serviceImage.imageUrl}
+                              alt={serviceImage.description}
+                              fill
+                              className="object-cover"
+                              data-ai-hint={serviceImage.imageHint}
+                            />
+                          </Link>
+                        )}
+                      </CardHeader>
+                      <CardContent className="p-6 space-y-2 flex-grow">
+                        <CardTitle className="font-bold text-xl">
+                          {service.title}
+                        </CardTitle>
+                        <CardDescription className="text-xl text-muted-foreground whitespace-pre-wrap">
+                          {service.shortDescription}
+                        </CardDescription>
+                      </CardContent>
+                      <CardFooter className="p-6 pt-0 mt-auto">
+                        <Button
+                          asChild
+                          className="rounded-full"
+                          style={{ backgroundColor: '#982461' }}
+                        >
+                          <Link href={`/services/${service.slug}`}>Learn More</Link>
+                        </Button>
+                      </CardFooter>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              );
+            })}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-0 md:-left-12 top-1/2 -translate-y-1/2 fill-black z-10" />
+          <CarouselNext className="absolute right-0 md:-right-12 top-1/2 -translate-y-1/2 fill-black z-10" />
+        </Carousel>
         <div className="py-2 flex justify-center items-center gap-x-2 mt-4">
-          {scrollSnaps.map((_, index) => (
-            <DotButton
-              key={index}
-              onClick={() => onDotButtonClick(index)}
-              className={cn(
-                'h-2 w-2 rounded-full',
-                index === selectedIndex ? 'bg-primary' : 'bg-primary/20'
-              )}
-            />
-          ))}
-        </div>
-      </Carousel>
+            {scrollSnaps.map((_, index) => (
+              <DotButton
+                key={index}
+                onClick={() => onDotButtonClick(index)}
+                className={cn(
+                  'h-2 w-2 rounded-full',
+                  index === selectedIndex ? 'bg-primary' : 'bg-primary/20'
+                )}
+              />
+            ))}
+          </div>
+      </div>
       </div>
     </section>
   );
