@@ -25,14 +25,14 @@ const testimonials = [
   {
     name: 'Jane Smith',
     title: 'Manager, Sacco Unites',
-    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop',
+    avatar: 'https://images.unsplash.com/photo-1554151228-14d9def656e4?q=80&w=150&auto=format&fit=crop',
     testimonial:
       'The mobile banking app developed by Centrino has been a game-changer for our members. It\'s user-friendly and has significantly increased our digital engagement. Highly recommended!',
   },
   {
     name: 'Peter Jones',
     title: 'Director, MicroLend',
-    avatar: 'https://images.unsplash.com/photo-1537511446984-935f663eb1f4?q=80&w=150&auto=format&fit=crop',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop',
     testimonial:
       'We expanded our reach significantly with Centrino\'s agency banking platform. It has allowed us to serve customers in remote areas that were previously inaccessible. A fantastic solution!',
   },
@@ -49,7 +49,7 @@ export function TestimonialsSection() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <div className="flex items-center gap-2">
               <div className="w-3 h-3" style={{ backgroundColor: '#982461' }}/>
-                <p className="font-semibold tracking-wider text-sm text-muted-foreground">
+                <p className="font-semibold tracking-wider text-base text-muted-foreground">
                     TESTIMONIALS
                 </p>
             </div>
