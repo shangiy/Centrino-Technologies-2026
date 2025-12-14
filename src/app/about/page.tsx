@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { StatsSection } from '@/components/sections/stats-section';
 import { PhilosophySection } from '@/components/sections/philosophy-section';
@@ -6,8 +7,14 @@ import { TestimonialsSection } from '@/components/sections/testimonials-section'
 export default function AboutPage() {
   return (
     <div className="bg-background text-foreground">
-      <header className="py-12 bg-muted/20">
-        <h1 className="text-5xl font-bold text-center">About Us</h1>
+      <header
+        className="relative py-12 bg-muted/20 bg-cover bg-center"
+        style={{ backgroundImage: "url('/centrino_3D.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative">
+          <h1 className="text-5xl font-bold text-center text-white">About Us</h1>
+        </div>
       </header>
       <main className="container mx-auto py-16 px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
