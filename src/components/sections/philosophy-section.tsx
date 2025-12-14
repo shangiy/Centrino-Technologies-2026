@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -47,7 +48,7 @@ export function PhilosophySection() {
           </div>
           <div className="relative">
             <Image
-              src="/vision.png"
+              src="/centrino_3D.png"
               alt="Our Philosophy"
               width={600}
               height={400}
