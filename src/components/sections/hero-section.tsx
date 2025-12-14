@@ -26,7 +26,7 @@ export function HeroSection() {
             <h1 className="font-headline text-5xl font-bold tracking-tight sm:text-6xl">
               Smarter Tech Solutions for
               <br />
-              <span className="animate-gradient-text">
+              <span style={{ color: '#982461' }}>
                 Financial Institutions
               </span>
             </h1>
