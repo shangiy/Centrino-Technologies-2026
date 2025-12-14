@@ -13,6 +13,7 @@ import {
 } from '@/components/ui/dropdown-menu';
 import { cn } from '@/lib/utils';
 import { useState } from 'react';
+import { ModeToggle } from './mode-toggle';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -185,13 +186,16 @@ export function Header() {
               </nav>
             </SheetContent>
           </Sheet>
-          <Button
-            asChild
-            className="hidden rounded-full md:flex"
-            style={{ backgroundColor: '#982461' }}
-          >
-            <Link href="#contact">Contact us</Link>
-          </Button>
+          <div className='hidden md:flex items-center space-x-2'>
+            <ModeToggle />
+            <Button
+              asChild
+              className="rounded-full"
+              style={{ backgroundColor: '#982461' }}
+            >
+              <Link href="#contact">Contact us</Link>
+            </Button>
+          </div>
         </div>
       </div>
     </header>

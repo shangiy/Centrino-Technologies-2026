@@ -6,6 +6,7 @@ import { Footer } from '@/components/footer';
 import { Toaster } from "@/components/ui/toaster";
 import { TopBar } from '@/components/top-bar';
 import { ScrollToTop } from '@/components/scroll-to-top';
+import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
   title: 'Centrino Technologies 2026',
@@ -19,7 +20,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
@@ -37,12 +38,19 @@ export default function RootLayout({
           'min-h-screen bg-background font-body antialiased'
         )}
       >
-        <TopBar />
-        <Header />
-        <main>{children}</main>
-        <Footer />
-        <Toaster />
-        <ScrollToTop />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <TopBar />
+          <Header />
+          <main>{children}</main>
+          <Footer />
+          <Toaster />
+          <ScrollToTop />
+        </ThemeProvider>
       </body>
     </html>
   );
