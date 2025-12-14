@@ -14,12 +14,12 @@ export function HeroSection() {
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[radial-gradient(40%_50%_at_50%_20%,hsl(var(--primary)/0.2),transparent)]"
       />
-      <div className="grid items-center gap-12 md:grid-cols-2">
-        <div className="container pl-8">
+      <div className="container pl-8">
+        <div className="grid items-center gap-12 md:grid-cols-2">
           <div className="space-y-6">
             <div className="mb-4 flex items-center gap-2">
-              <Globe className="h-5 w-5 animate-spin-slow text-primary" />
-              <p className="font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
+              <Globe className="h-6 w-6 animate-spin-slow text-primary" />
+              <p className="text-lg font-semibold tracking-wider animate-gradient-text !text-transparent bg-clip-text">
                 WELCOME TO CENTRINO TECHNOLOGIES
               </p>
             </div>
@@ -39,19 +39,19 @@ export function HeroSection() {
               </Button>
             </div>
           </div>
-        </div>
-        <div className="relative h-[500px] w-full flex items-center justify-center">
-          <SplineScene />
-          <div className="absolute bottom-4 right-4">
-            <Button
-              asChild
-              size="lg"
-              className="bg-[#982461] hover:bg-[#982461]/90"
-            >
-              <Link href="#services">
-                Explore Here <ArrowRight />
-              </Link>
-            </Button>
+          <div className="relative h-[500px] w-full flex items-center justify-center">
+            <SplineScene />
+            <div className="absolute bottom-4 right-4">
+              <Button
+                asChild
+                size="lg"
+                className="bg-[#982461] hover:bg-[#982461]/90"
+              >
+                <Link href="#services">
+                  Explore Here <ArrowRight />
+                </Link>
+              </Button>
+            </div>
           </div>
         </div>
       </div>
